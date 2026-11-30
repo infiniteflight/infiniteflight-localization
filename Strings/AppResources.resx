@@ -5144,4 +5144,136 @@ Press Cancel to turn it off.</value>
     <value>Sign in was cancelled.</value>
     <comment>Sign in was cancelled.</comment>
   </data>
+  <data name="Account.SectionUpper" xml:space="preserve">
+    <value>ACCOUNT</value>
+    <comment>ACCOUNT</comment>
+  </data>
+  <data name="Account.DevicePurchase.Other.Description.AppStore" xml:space="preserve">
+    <value>Your App Store purchase is on another account: {0}</value>
+    <comment>Your App Store purchase is on another account: {0}</comment>
+  </data>
+  <data name="Account.DevicePurchase.Other.Description.GooglePlay" xml:space="preserve">
+    <value>Your Google Play purchase is on another account: {0}</value>
+    <comment>Your Google Play purchase is on another account: {0}</comment>
+  </data>
+  <data name="Account.DevicePurchase.SwitchUpper" xml:space="preserve">
+    <value>SWITCH</value>
+    <comment>SWITCH</comment>
+  </data>
+  <data name="Account.DevicePurchase.Family.Description" xml:space="preserve">
+    <value>Pro on this device is shared by your family.</value>
+    <comment>Pro on this device is shared by your family.</comment>
+  </data>
+  <data name="Account.SwitchAccount.Description" xml:space="preserve">
+    <value>Use another account</value>
+    <comment>Use another account</comment>
+  </data>
+  <data name="Account.SignOut.Title" xml:space="preserve">
+    <value>Sign Out</value>
+    <comment>Sign Out</comment>
+  </data>
+  <data name="Account.SignOut.Description" xml:space="preserve">
+    <value>Use the app without an account</value>
+    <comment>Use the app without an account</comment>
+  </data>
+  <data name="Account.SignOut.Confirm.Title" xml:space="preserve">
+    <value>Sign out of {0}?</value>
+    <comment>Sign out of {0}?</comment>
+  </data>
+  <data name="Account.SignOut.Confirm.Message" xml:space="preserve">
+    <value>Your flights are not saved while you are signed out.</value>
+    <comment>Your flights are not saved while you are signed out.</comment>
+  </data>
+  <data name="Account.SignOut.Confirm.MessagePro" xml:space="preserve">
+    <value>Your flights are not saved while you are signed out. Pro stays on {0}. You can sign back in at any time.</value>
+    <comment>Your flights are not saved while you are signed out. Pro stays on {0}. You can sign back in at any time.</comment>
+  </data>
+  <data name="Account.ProUntil" xml:space="preserve">
+    <value>Pro until {0}</value>
+    <comment>Pro until {0}</comment>
+  </data>
+  <data name="Account.NoSubscription" xml:space="preserve">
+    <value>No active subscription</value>
+    <comment>No active subscription</comment>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>Bought with {0}</value>
+    <comment>Bought with {0}</comment>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+    <comment>App Store</comment>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+    <comment>Google Play</comment>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>the website</value>
+    <comment>the website</comment>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>Keep your account safe</value>
+    <comment>Keep your account safe</comment>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>Link your Infinite Flight Community account, so you can sign in again on a new phone.</value>
+    <comment>Link your Infinite Flight Community account, so you can sign in again on a new phone.</comment>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>Link Community</value>
+    <comment>Link Community</comment>
+  </data>
+  <data name="Account.NoCallsign" xml:space="preserve">
+    <value>No callsign yet</value>
+    <comment>No callsign yet</comment>
+  </data>
+  <data name="Account.Facts.Flights" xml:space="preserve">
+    <value>{0} flights</value>
+    <comment>{0} flights</comment>
+  </data>
+  <data name="Account.Facts.NoFlights" xml:space="preserve">
+    <value>No flights</value>
+    <comment>No flights</comment>
+  </data>
+  <data name="Account.Facts.Grade" xml:space="preserve">
+    <value>Grade {0}</value>
+    <comment>Grade {0}</comment>
+  </data>
+  <data name="Account.Facts.Pro" xml:space="preserve">
+    <value>Pro</value>
+    <comment>Pro</comment>
+  </data>
+  <data name="Account.DevicePurchase.MergeUpper" xml:space="preserve">
+    <value>MOVE HERE</value>
+    <comment>MOVE HERE</comment>
+  </data>
+  <data name="Account.Merge.Done.Title" xml:space="preserve">
+    <value>Purchase moved</value>
+    <comment>Purchase moved</comment>
+  </data>
+  <data name="Account.Merge.Done.Message" xml:space="preserve">
+    <value>Your purchase is now on {0}.</value>
+    <comment>Your purchase is now on {0}.</comment>
+  </data>
+  <data name="Account.Purchase.Renews" xml:space="preserve">
+    <value>renews {0}</value>
+    <comment>renews {0}</comment>
+  </data>
+  <data name="Account.Purchase.Ends" xml:space="preserve">
+    <value>ends {0}</value>
+    <comment>ends {0}</comment>
+  </data>
+  <data name="Account.Purchase.Ended" xml:space="preserve">
+    <value>ended {0}</value>
+    <comment>ended {0}</comment>
+  </data>
+  <data name="Account.Purchase.Since" xml:space="preserve">
+    <value>since {0}</value>
+    <comment>since {0}</comment>
+  </data>
+  <data name="Account.DevicePurchase.GetHelpUpper" xml:space="preserve">
+    <value>GET HELP</value>
+    <comment>GET HELP</comment>
+  </data>
 </root>
