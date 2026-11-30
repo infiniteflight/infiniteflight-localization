@@ -11201,5 +11201,342 @@ namespace Fds.Framework.EmbeddedResources {
                 return ResourceManager.GetString("Error.LoginCancelled", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///   Looks up a localized string similar to ACCOUNT.
+        /// </summary>
+        internal static string Account_SectionUpper {
+            get {
+                return ResourceManager.GetString("Account.SectionUpper", resourceCulture);
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your App Store purchase is on another account: {0}.
+        /// </summary>
+        internal static string Account_DevicePurchase_Other_Description_AppStore {
+            get {
+                return ResourceManager.GetString("Account.DevicePurchase.Other.Description.AppStore", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your Google Play purchase is on another account: {0}.
+        /// </summary>
+        internal static string Account_DevicePurchase_Other_Description_GooglePlay {
+            get {
+                return ResourceManager.GetString("Account.DevicePurchase.Other.Description.GooglePlay", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to SWITCH.
+        /// </summary>
+        internal static string Account_DevicePurchase_SwitchUpper {
+            get {
+                return ResourceManager.GetString("Account.DevicePurchase.SwitchUpper", resourceCulture);
+            }
+        }
+
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pro on this device is shared by your family..
+        /// </summary>
+        internal static string Account_DevicePurchase_Family_Description {
+            get {
+                return ResourceManager.GetString("Account.DevicePurchase.Family.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use another account.
+        /// </summary>
+        internal static string Account_SwitchAccount_Description {
+            get {
+                return ResourceManager.GetString("Account.SwitchAccount.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Sign Out.
+        /// </summary>
+        internal static string Account_SignOut_Title {
+            get {
+                return ResourceManager.GetString("Account.SignOut.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Use the app without an account.
+        /// </summary>
+        internal static string Account_SignOut_Description {
+            get {
+                return ResourceManager.GetString("Account.SignOut.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Sign out of {0}?.
+        /// </summary>
+        internal static string Account_SignOut_Confirm_Title {
+            get {
+                return ResourceManager.GetString("Account.SignOut.Confirm.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your flights are not saved while you are signed out..
+        /// </summary>
+        internal static string Account_SignOut_Confirm_Message {
+            get {
+                return ResourceManager.GetString("Account.SignOut.Confirm.Message", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your flights are not saved while you are signed out. Pro stays on {0}. You can sign back in at any time..
+        /// </summary>
+        internal static string Account_SignOut_Confirm_MessagePro {
+            get {
+                return ResourceManager.GetString("Account.SignOut.Confirm.MessagePro", resourceCulture);
+            }
+        }
+
+
+
+
+        
+
+
+
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pro until {0}.
+        /// </summary>
+        internal static string Account_ProUntil {
+            get {
+                return ResourceManager.GetString("Account.ProUntil", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No active subscription.
+        /// </summary>
+        internal static string Account_NoSubscription {
+            get {
+                return ResourceManager.GetString("Account.NoSubscription", resourceCulture);
+            }
+        }
+
+
+
+        
+
+        
+
+        
+
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Bought with {0}.
+        /// </summary>
+        internal static string Settings_Account_Subscription_BoughtWith {
+            get {
+                return ResourceManager.GetString("Settings.Account.Subscription.BoughtWith", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to App Store.
+        /// </summary>
+        internal static string Settings_Account_Store_AppStore {
+            get {
+                return ResourceManager.GetString("Settings.Account.Store.AppStore", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Google Play.
+        /// </summary>
+        internal static string Settings_Account_Store_GooglePlay {
+            get {
+                return ResourceManager.GetString("Settings.Account.Store.GooglePlay", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to the website.
+        /// </summary>
+        internal static string Settings_Account_Store_Website {
+            get {
+                return ResourceManager.GetString("Settings.Account.Store.Website", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Keep your account safe.
+        /// </summary>
+        internal static string PurchaseLinkPrompt_Title {
+            get {
+                return ResourceManager.GetString("PurchaseLinkPrompt.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Link your Infinite Flight Community account, so you can sign in again on a new phone..
+        /// </summary>
+        internal static string PurchaseLinkPrompt_Message {
+            get {
+                return ResourceManager.GetString("PurchaseLinkPrompt.Message", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Link Community.
+        /// </summary>
+        internal static string PurchaseLinkPrompt_Link {
+            get {
+                return ResourceManager.GetString("PurchaseLinkPrompt.Link", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to No callsign yet.
+        /// </summary>
+        internal static string Account_NoCallsign {
+            get {
+                return ResourceManager.GetString("Account.NoCallsign", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} flights.
+        /// </summary>
+        internal static string Account_Facts_Flights {
+            get {
+                return ResourceManager.GetString("Account.Facts.Flights", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No flights.
+        /// </summary>
+        internal static string Account_Facts_NoFlights {
+            get {
+                return ResourceManager.GetString("Account.Facts.NoFlights", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Grade {0}.
+        /// </summary>
+        internal static string Account_Facts_Grade {
+            get {
+                return ResourceManager.GetString("Account.Facts.Grade", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pro.
+        /// </summary>
+        internal static string Account_Facts_Pro {
+            get {
+                return ResourceManager.GetString("Account.Facts.Pro", resourceCulture);
+            }
+        }
+
+
+        
+
+
+        
+
+
+        /// <summary>
+        ///   Looks up a localized string similar to MOVE HERE.
+        /// </summary>
+        internal static string Account_DevicePurchase_MergeUpper {
+            get {
+                return ResourceManager.GetString("Account.DevicePurchase.MergeUpper", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Purchase moved.
+        /// </summary>
+        internal static string Account_Merge_Done_Title {
+            get {
+                return ResourceManager.GetString("Account.Merge.Done.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your purchase is now on {0}..
+        /// </summary>
+        internal static string Account_Merge_Done_Message {
+            get {
+                return ResourceManager.GetString("Account.Merge.Done.Message", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to renews {0}.
+        /// </summary>
+        internal static string Account_Purchase_Renews {
+            get {
+                return ResourceManager.GetString("Account.Purchase.Renews", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to ends {0}.
+        /// </summary>
+        internal static string Account_Purchase_Ends {
+            get {
+                return ResourceManager.GetString("Account.Purchase.Ends", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to ended {0}.
+        /// </summary>
+        internal static string Account_Purchase_Ended {
+            get {
+                return ResourceManager.GetString("Account.Purchase.Ended", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to since {0}.
+        /// </summary>
+        internal static string Account_Purchase_Since {
+            get {
+                return ResourceManager.GetString("Account.Purchase.Since", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to GET HELP.
+        /// </summary>
+        internal static string Account_DevicePurchase_GetHelpUpper {
+            get {
+                return ResourceManager.GetString("Account.DevicePurchase.GetHelpUpper", resourceCulture);
+            }
+        }
     }
 }
