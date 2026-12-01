@@ -11538,5 +11538,50 @@ namespace Fds.Framework.EmbeddedResources {
                 return ResourceManager.GetString("Account.DevicePurchase.GetHelpUpper", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///   Looks up a localized string similar to YOU ALREADY HAVE PRO.
+        /// </summary>
+        internal static string Paywall_ExistingPro_HeaderUpper {
+            get {
+                return ResourceManager.GetString("Paywall.ExistingPro.HeaderUpper", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to This Apple ID is linked to this account, which has Pro. You do not need to buy Pro again..
+        /// </summary>
+        internal static string Paywall_ExistingPro_Description_AppStore {
+            get {
+                return ResourceManager.GetString("Paywall.ExistingPro.Description.AppStore", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your Google Play subscription is on this account. You do not need to buy Pro again..
+        /// </summary>
+        internal static string Paywall_ExistingPro_Description_GooglePlay {
+            get {
+                return ResourceManager.GetString("Paywall.ExistingPro.Description.GooglePlay", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Continue as {0}.
+        /// </summary>
+        internal static string Paywall_ExistingPro_ContinueAs {
+            get {
+                return ResourceManager.GetString("Paywall.ExistingPro.ContinueAs", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Not your account?.
+        /// </summary>
+        internal static string Paywall_ExistingPro_OtherAccount {
+            get {
+                return ResourceManager.GetString("Paywall.ExistingPro.OtherAccount", resourceCulture);
+            }
+        }
     }
 }
