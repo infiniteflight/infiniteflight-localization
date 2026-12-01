@@ -5276,4 +5276,24 @@ Press Cancel to turn it off.</value>
     <value>GET HELP</value>
     <comment>GET HELP</comment>
   </data>
+  <data name="Paywall.ExistingPro.HeaderUpper" xml:space="preserve">
+    <value>YOU ALREADY HAVE PRO</value>
+    <comment>YOU ALREADY HAVE PRO</comment>
+  </data>
+  <data name="Paywall.ExistingPro.Description.AppStore" xml:space="preserve">
+    <value>This Apple ID is linked to this account, which has Pro. You do not need to buy Pro again.</value>
+    <comment>This Apple ID is linked to this account, which has Pro. You do not need to buy Pro again.</comment>
+  </data>
+  <data name="Paywall.ExistingPro.Description.GooglePlay" xml:space="preserve">
+    <value>Your Google Play subscription is on this account. You do not need to buy Pro again.</value>
+    <comment>Your Google Play subscription is on this account. You do not need to buy Pro again.</comment>
+  </data>
+  <data name="Paywall.ExistingPro.ContinueAs" xml:space="preserve">
+    <value>Continue as {0}</value>
+    <comment>Continue as {0}</comment>
+  </data>
+  <data name="Paywall.ExistingPro.OtherAccount" xml:space="preserve">
+    <value>Not your account?</value>
+    <comment>Not your account?</comment>
+  </data>
 </root>
