@@ -3427,4 +3427,56 @@ Bármikor lemondhatja a Google Play előfizetési központjában.</value>
     <value>Tárca feltöltése</value>
     <comment>Call to action on the top-up card</comment>
   </data>
+  <data name="LocalNetworkAccess.Title" xml:space="preserve">
+    <value>Csatlakozás az eszközeidhez</value>
+    <comment>Title of the dialog that explains why Infinite Flight asks for the Android "Nearby devices" (local network) permission</comment>
+  </data>
+  <data name="LocalNetworkAccess.Connect" xml:space="preserve">
+    <value>Az Infinite Flight Connect segítségével a többi eszközödön futó alkalmazások, például egy táblagépen, megtalálják az Infinite Flightot a Wi-Fi-hálózatodon, és automatikusan csatlakoznak hozzá.</value>
+    <comment>Dialog text when Infinite Flight Connect needs the Android local network permission</comment>
+  </data>
+  <data name="LocalNetworkAccess.EfbLink" xml:space="preserve">
+    <value>Az EFB Összekapcsolás elküldi a pozíciódat és a forgalmat a többi eszközödön futó alkalmazásoknak, például a ForeFlightnak, a Wi-Fi-hálózatodon keresztül.</value>
+    <comment>Dialog text when EFB Link needs the Android local network permission. Use the same name for EFB Link as in Settings.General.ForeFlight.Title</comment>
+  </data>
+  <data name="LocalNetworkAccess.ConnectAndEfbLink" xml:space="preserve">
+    <value>Az Infinite Flight Connect és az EFB Összekapcsolás segítségével a többi eszközödön futó alkalmazások, például a ForeFlight, megtalálják az Infinite Flightot a Wi-Fi-hálózatodon, és automatikusan csatlakoznak hozzá.</value>
+    <comment>Dialog text when Infinite Flight Connect and EFB Link both need the Android local network permission</comment>
+  </data>
+  <data name="LocalNetworkAccess.Permission" xml:space="preserve">
+    <value>Az Android ezt az engedélyt „Közeli eszközök” néven nevezi. Az Infinite Flight csak a saját eszközeidhez használja a helyi hálózatodon.</value>
+    <comment>Second paragraph of the dialog. "Nearby devices" must be the name Android shows for this permission in this language</comment>
+  </data>
+  <data name="LocalNetworkAccess.NotNow" xml:space="preserve">
+    <value>Ne most</value>
+    <comment>Button: do not turn the feature on now</comment>
+  </data>
+  <data name="LocalNetworkAccess.TurnOff" xml:space="preserve">
+    <value>Kikapcsolás</value>
+    <comment>Button: turn the feature off (it cannot work without the permission). Must be different from LocalNetworkAccess.Close</comment>
+  </data>
+  <data name="LocalNetworkAccess.DeniedTitle" xml:space="preserve">
+    <value>A közeli eszközök nincsenek engedélyezve</value>
+    <comment>Title of the dialog after the user said no to the Android "Nearby devices" permission twice</comment>
+  </data>
+  <data name="LocalNetworkAccess.Denied.Connect" xml:space="preserve">
+    <value>Az Infinite Flight Connect ki van kapcsolva. A használatához engedélyezd a „Közeli eszközök” engedélyt az Infinite Flight számára az Android beállításaiban, majd kapcsold be újra az Infinite Flightban.</value>
+    <comment>Dialog text after the user said no twice: Infinite Flight Connect is off</comment>
+  </data>
+  <data name="LocalNetworkAccess.Denied.EfbLink" xml:space="preserve">
+    <value>Az EFB Összekapcsolás ki van kapcsolva. A használatához engedélyezd a „Közeli eszközök” engedélyt az Infinite Flight számára az Android beállításaiban, majd kapcsold be újra az Infinite Flightban.</value>
+    <comment>Dialog text after the user said no twice: EFB Link is off</comment>
+  </data>
+  <data name="LocalNetworkAccess.Denied.ConnectAndEfbLink" xml:space="preserve">
+    <value>Az Infinite Flight Connect és az EFB Összekapcsolás ki van kapcsolva. A használatukhoz engedélyezd a „Közeli eszközök” engedélyt az Infinite Flight számára az Android beállításaiban, majd kapcsold be őket újra az Infinite Flightban.</value>
+    <comment>Dialog text after the user said no twice: Infinite Flight Connect and EFB Link are off</comment>
+  </data>
+  <data name="LocalNetworkAccess.OpenSettings" xml:space="preserve">
+    <value>Beállítások megnyitása</value>
+    <comment>Button: open the Android settings page of the app</comment>
+  </data>
+  <data name="LocalNetworkAccess.Close" xml:space="preserve">
+    <value>Bezárás</value>
+    <comment>Button: close the dialog</comment>
+  </data>
 </root>

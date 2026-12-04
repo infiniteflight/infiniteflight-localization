@@ -4228,4 +4228,56 @@ Pulsa Cancelar para desactivarlo.</value>
     <value>Recargar cartera</value>
     <comment>Call to action on the top-up card</comment>
   </data>
+  <data name="LocalNetworkAccess.Title" xml:space="preserve">
+    <value>Conecta tus dispositivos</value>
+    <comment>Title of the dialog that explains why Infinite Flight asks for the Android "Nearby devices" (local network) permission</comment>
+  </data>
+  <data name="LocalNetworkAccess.Connect" xml:space="preserve">
+    <value>Infinite Flight Connect permite que las apps de tus otros dispositivos, como una tableta, encuentren Infinite Flight en tu red Wi-Fi y se conecten automáticamente.</value>
+    <comment>Dialog text when Infinite Flight Connect needs the Android local network permission</comment>
+  </data>
+  <data name="LocalNetworkAccess.EfbLink" xml:space="preserve">
+    <value>El link con EFB envía tu posición y el tráfico a apps como ForeFlight en tus otros dispositivos, a través de tu red Wi-Fi.</value>
+    <comment>Dialog text when EFB Link needs the Android local network permission. Use the same name for EFB Link as in Settings.General.ForeFlight.Title</comment>
+  </data>
+  <data name="LocalNetworkAccess.ConnectAndEfbLink" xml:space="preserve">
+    <value>Infinite Flight Connect y el link con EFB permiten que las apps de tus otros dispositivos, como ForeFlight, encuentren Infinite Flight en tu red Wi-Fi y se conecten automáticamente.</value>
+    <comment>Dialog text when Infinite Flight Connect and EFB Link both need the Android local network permission</comment>
+  </data>
+  <data name="LocalNetworkAccess.Permission" xml:space="preserve">
+    <value>Android llama a este permiso «Dispositivos cercanos». Infinite Flight solo lo usa para tus propios dispositivos en tu red local.</value>
+    <comment>Second paragraph of the dialog. "Nearby devices" must be the name Android shows for this permission in this language</comment>
+  </data>
+  <data name="LocalNetworkAccess.NotNow" xml:space="preserve">
+    <value>Más tarde</value>
+    <comment>Button: do not turn the feature on now</comment>
+  </data>
+  <data name="LocalNetworkAccess.TurnOff" xml:space="preserve">
+    <value>Desactivar</value>
+    <comment>Button: turn the feature off (it cannot work without the permission). Must be different from LocalNetworkAccess.Close</comment>
+  </data>
+  <data name="LocalNetworkAccess.DeniedTitle" xml:space="preserve">
+    <value>Dispositivos cercanos no permitidos</value>
+    <comment>Title of the dialog after the user said no to the Android "Nearby devices" permission twice</comment>
+  </data>
+  <data name="LocalNetworkAccess.Denied.Connect" xml:space="preserve">
+    <value>Infinite Flight Connect está desactivado. Para usarlo, permite «Dispositivos cercanos» para Infinite Flight en los ajustes de Android y vuelve a activarlo en Infinite Flight.</value>
+    <comment>Dialog text after the user said no twice: Infinite Flight Connect is off</comment>
+  </data>
+  <data name="LocalNetworkAccess.Denied.EfbLink" xml:space="preserve">
+    <value>El link con EFB está desactivado. Para usarlo, permite «Dispositivos cercanos» para Infinite Flight en los ajustes de Android y vuelve a activarlo en Infinite Flight.</value>
+    <comment>Dialog text after the user said no twice: EFB Link is off</comment>
+  </data>
+  <data name="LocalNetworkAccess.Denied.ConnectAndEfbLink" xml:space="preserve">
+    <value>Infinite Flight Connect y el link con EFB están desactivados. Para usarlos, permite «Dispositivos cercanos» para Infinite Flight en los ajustes de Android y vuelve a activarlos en Infinite Flight.</value>
+    <comment>Dialog text after the user said no twice: Infinite Flight Connect and EFB Link are off</comment>
+  </data>
+  <data name="LocalNetworkAccess.OpenSettings" xml:space="preserve">
+    <value>Abrir ajustes</value>
+    <comment>Button: open the Android settings page of the app</comment>
+  </data>
+  <data name="LocalNetworkAccess.Close" xml:space="preserve">
+    <value>Cerrar</value>
+    <comment>Button: close the dialog</comment>
+  </data>
 </root>
