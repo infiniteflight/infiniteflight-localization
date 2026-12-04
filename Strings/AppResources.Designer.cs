@@ -11583,5 +11583,122 @@ namespace Fds.Framework.EmbeddedResources {
                 return ResourceManager.GetString("Paywall.ExistingPro.OtherAccount", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Connect to Your Devices.
+        /// </summary>
+        internal static string LocalNetworkAccess_Title {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.Title", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Infinite Flight Connect lets apps on your other devices, such as a tablet, find Infinite Flight on your Wi-Fi network and connect to it automatically..
+        /// </summary>
+        internal static string LocalNetworkAccess_Connect {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.Connect", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to EFB Link sends your position and traffic to apps such as ForeFlight on your other devices, over your Wi-Fi network..
+        /// </summary>
+        internal static string LocalNetworkAccess_EfbLink {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.EfbLink", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Infinite Flight Connect and EFB Link let apps on your other devices, such as ForeFlight, find Infinite Flight on your Wi-Fi network and connect to it automatically..
+        /// </summary>
+        internal static string LocalNetworkAccess_ConnectAndEfbLink {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.ConnectAndEfbLink", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Android calls this permission "Nearby devices". Infinite Flight uses it only for your own devices on your local network..
+        /// </summary>
+        internal static string LocalNetworkAccess_Permission {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.Permission", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Not Now.
+        /// </summary>
+        internal static string LocalNetworkAccess_NotNow {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.NotNow", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Turn Off.
+        /// </summary>
+        internal static string LocalNetworkAccess_TurnOff {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.TurnOff", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Nearby Devices Not Allowed.
+        /// </summary>
+        internal static string LocalNetworkAccess_DeniedTitle {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.DeniedTitle", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Infinite Flight Connect is off. To use it, allow "Nearby devices" for Infinite Flight in Android Settings, then turn it on again in Infinite Flight..
+        /// </summary>
+        internal static string LocalNetworkAccess_Denied_Connect {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.Denied.Connect", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to EFB Link is off. To use it, allow "Nearby devices" for Infinite Flight in Android Settings, then turn it on again in Infinite Flight..
+        /// </summary>
+        internal static string LocalNetworkAccess_Denied_EfbLink {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.Denied.EfbLink", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Infinite Flight Connect and EFB Link are off. To use them, allow "Nearby devices" for Infinite Flight in Android Settings, then turn them on again in Infinite Flight..
+        /// </summary>
+        internal static string LocalNetworkAccess_Denied_ConnectAndEfbLink {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.Denied.ConnectAndEfbLink", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Open Settings.
+        /// </summary>
+        internal static string LocalNetworkAccess_OpenSettings {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.OpenSettings", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Close.
+        /// </summary>
+        internal static string LocalNetworkAccess_Close {
+            get {
+                return ResourceManager.GetString("LocalNetworkAccess.Close", resourceCulture);
+            }
+        }
     }
 }
