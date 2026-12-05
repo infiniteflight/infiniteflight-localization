@@ -4772,55 +4772,15 @@ Would you like to delete it?</comment>
     <comment>Call to action on the top-up card</comment>
   </data>
   <data name="LocalNetworkAccess.Title" xml:space="preserve">
-    <value>连接您的设备</value>
-    <comment>Title of the dialog that explains why Infinite Flight asks for the Android "Nearby devices" (local network) permission</comment>
+    <value>允许访问附近的设备</value>
+    <comment>Title of the dialog shown before the Android "Nearby devices" (local network) permission prompt. Use the name Android shows for this permission in this language</comment>
   </data>
-  <data name="LocalNetworkAccess.Connect" xml:space="preserve">
-    <value>Infinite Flight Connect 让您其他设备（例如平板电脑）上的应用在您的 Wi-Fi 网络中找到 Infinite Flight 并自动连接。</value>
-    <comment>Dialog text when Infinite Flight Connect needs the Android local network permission</comment>
-  </data>
-  <data name="LocalNetworkAccess.EfbLink" xml:space="preserve">
-    <value>电子飞行包（EFB）连接会通过您的 Wi-Fi 网络，将您的位置和交通数据发送到您其他设备上的 ForeFlight 等应用。</value>
-    <comment>Dialog text when EFB Link needs the Android local network permission. Use the same name for EFB Link as in Settings.General.ForeFlight.Title</comment>
-  </data>
-  <data name="LocalNetworkAccess.ConnectAndEfbLink" xml:space="preserve">
-    <value>Infinite Flight Connect 和电子飞行包（EFB）连接让您其他设备上的应用（例如 ForeFlight）在您的 Wi-Fi 网络中找到 Infinite Flight 并自动连接。</value>
-    <comment>Dialog text when Infinite Flight Connect and EFB Link both need the Android local network permission</comment>
-  </data>
-  <data name="LocalNetworkAccess.Permission" xml:space="preserve">
-    <value>Android 将此权限称为“附近的设备”。Infinite Flight 仅将其用于您本地网络中您自己的设备。</value>
-    <comment>Second paragraph of the dialog. "Nearby devices" must be the name Android shows for this permission in this language</comment>
-  </data>
-  <data name="LocalNetworkAccess.NotNow" xml:space="preserve">
-    <value>以后再说</value>
-    <comment>Button: do not turn the feature on now</comment>
-  </data>
-  <data name="LocalNetworkAccess.TurnOff" xml:space="preserve">
-    <value>关闭此功能</value>
-    <comment>Button: turn the feature off (it cannot work without the permission). Must be different from LocalNetworkAccess.Close</comment>
-  </data>
-  <data name="LocalNetworkAccess.DeniedTitle" xml:space="preserve">
-    <value>未允许访问附近的设备</value>
-    <comment>Title of the dialog after the user said no to the Android "Nearby devices" permission twice</comment>
-  </data>
-  <data name="LocalNetworkAccess.Denied.Connect" xml:space="preserve">
-    <value>Infinite Flight Connect 已关闭。如需使用，请在 Android 设置中允许 Infinite Flight 使用“附近的设备”，然后在 Infinite Flight 中重新开启。</value>
-    <comment>Dialog text after the user said no twice: Infinite Flight Connect is off</comment>
-  </data>
-  <data name="LocalNetworkAccess.Denied.EfbLink" xml:space="preserve">
-    <value>电子飞行包（EFB）连接已关闭。如需使用，请在 Android 设置中允许 Infinite Flight 使用“附近的设备”，然后在 Infinite Flight 中重新开启。</value>
-    <comment>Dialog text after the user said no twice: EFB Link is off</comment>
-  </data>
-  <data name="LocalNetworkAccess.Denied.ConnectAndEfbLink" xml:space="preserve">
-    <value>Infinite Flight Connect 和电子飞行包（EFB）连接已关闭。如需使用，请在 Android 设置中允许 Infinite Flight 使用“附近的设备”，然后在 Infinite Flight 中重新开启。</value>
-    <comment>Dialog text after the user said no twice: Infinite Flight Connect and EFB Link are off</comment>
+  <data name="LocalNetworkAccess.Message" xml:space="preserve">
+    <value>需要此权限，您 Wi-Fi 网络中的应用才能找到并连接到 Infinite Flight。</value>
+    <comment>Text of the dialog shown before the Android "Nearby devices" permission prompt. Infinite Flight Connect and EFB Link need this permission</comment>
   </data>
   <data name="LocalNetworkAccess.OpenSettings" xml:space="preserve">
     <value>打开设置</value>
-    <comment>Button: open the Android settings page of the app</comment>
-  </data>
-  <data name="LocalNetworkAccess.Close" xml:space="preserve">
-    <value>关闭</value>
-    <comment>Button: close the dialog</comment>
+    <comment>Button that opens the Android settings page of the app. It replaces Continue when Android no longer shows its permission prompt</comment>
   </data>
 </root>

@@ -4120,55 +4120,15 @@ Appuyez sur Annuler pour désactiver.</value>
     <comment>Call to action on the top-up card</comment>
   </data>
   <data name="LocalNetworkAccess.Title" xml:space="preserve">
-    <value>Connexion à vos appareils</value>
-    <comment>Title of the dialog that explains why Infinite Flight asks for the Android "Nearby devices" (local network) permission</comment>
+    <value>Autoriser les appareils à proximité</value>
+    <comment>Title of the dialog shown before the Android "Nearby devices" (local network) permission prompt. Use the name Android shows for this permission in this language</comment>
   </data>
-  <data name="LocalNetworkAccess.Connect" xml:space="preserve">
-    <value>Infinite Flight Connect permet aux applis de vos autres appareils, comme une tablette, de trouver Infinite Flight sur votre réseau Wi-Fi et de s'y connecter automatiquement.</value>
-    <comment>Dialog text when Infinite Flight Connect needs the Android local network permission</comment>
-  </data>
-  <data name="LocalNetworkAccess.EfbLink" xml:space="preserve">
-    <value>Le lien EFB envoie votre position et le trafic aux applis comme ForeFlight sur vos autres appareils, via votre réseau Wi-Fi.</value>
-    <comment>Dialog text when EFB Link needs the Android local network permission. Use the same name for EFB Link as in Settings.General.ForeFlight.Title</comment>
-  </data>
-  <data name="LocalNetworkAccess.ConnectAndEfbLink" xml:space="preserve">
-    <value>Infinite Flight Connect et le lien EFB permettent aux applis de vos autres appareils, comme ForeFlight, de trouver Infinite Flight sur votre réseau Wi-Fi et de s'y connecter automatiquement.</value>
-    <comment>Dialog text when Infinite Flight Connect and EFB Link both need the Android local network permission</comment>
-  </data>
-  <data name="LocalNetworkAccess.Permission" xml:space="preserve">
-    <value>Android appelle cette autorisation « Appareils à proximité ». Infinite Flight ne l'utilise que pour vos propres appareils sur votre réseau local.</value>
-    <comment>Second paragraph of the dialog. "Nearby devices" must be the name Android shows for this permission in this language</comment>
-  </data>
-  <data name="LocalNetworkAccess.NotNow" xml:space="preserve">
-    <value>Pas maintenant</value>
-    <comment>Button: do not turn the feature on now</comment>
-  </data>
-  <data name="LocalNetworkAccess.TurnOff" xml:space="preserve">
-    <value>Désactiver</value>
-    <comment>Button: turn the feature off (it cannot work without the permission). Must be different from LocalNetworkAccess.Close</comment>
-  </data>
-  <data name="LocalNetworkAccess.DeniedTitle" xml:space="preserve">
-    <value>Appareils à proximité non autorisés</value>
-    <comment>Title of the dialog after the user said no to the Android "Nearby devices" permission twice</comment>
-  </data>
-  <data name="LocalNetworkAccess.Denied.Connect" xml:space="preserve">
-    <value>Infinite Flight Connect est désactivé. Pour l'utiliser, autorisez « Appareils à proximité » pour Infinite Flight dans les paramètres Android, puis réactivez-le dans Infinite Flight.</value>
-    <comment>Dialog text after the user said no twice: Infinite Flight Connect is off</comment>
-  </data>
-  <data name="LocalNetworkAccess.Denied.EfbLink" xml:space="preserve">
-    <value>Le lien EFB est désactivé. Pour l'utiliser, autorisez « Appareils à proximité » pour Infinite Flight dans les paramètres Android, puis réactivez-le dans Infinite Flight.</value>
-    <comment>Dialog text after the user said no twice: EFB Link is off</comment>
-  </data>
-  <data name="LocalNetworkAccess.Denied.ConnectAndEfbLink" xml:space="preserve">
-    <value>Infinite Flight Connect et le lien EFB sont désactivés. Pour les utiliser, autorisez « Appareils à proximité » pour Infinite Flight dans les paramètres Android, puis réactivez-les dans Infinite Flight.</value>
-    <comment>Dialog text after the user said no twice: Infinite Flight Connect and EFB Link are off</comment>
+  <data name="LocalNetworkAccess.Message" xml:space="preserve">
+    <value>Nécessaire pour que les applications de votre réseau Wi-Fi puissent trouver Infinite Flight et s'y connecter.</value>
+    <comment>Text of the dialog shown before the Android "Nearby devices" permission prompt. Infinite Flight Connect and EFB Link need this permission</comment>
   </data>
   <data name="LocalNetworkAccess.OpenSettings" xml:space="preserve">
     <value>Ouvrir les paramètres</value>
-    <comment>Button: open the Android settings page of the app</comment>
-  </data>
-  <data name="LocalNetworkAccess.Close" xml:space="preserve">
-    <value>Fermer</value>
-    <comment>Button: close the dialog</comment>
+    <comment>Button that opens the Android settings page of the app. It replaces Continue when Android no longer shows its permission prompt</comment>
   </data>
 </root>
