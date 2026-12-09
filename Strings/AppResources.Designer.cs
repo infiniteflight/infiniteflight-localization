@@ -6374,6 +6374,668 @@ namespace Fds.Framework.EmbeddedResources {
         }
 
         /// <summary>
+        ///   Looks up a localized string similar to monthly.
+        /// </summary>
+        internal static string ProPlans_BillingMonthly {
+            get {
+                return ResourceManager.GetString("ProPlans.BillingMonthly", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to 6-month.
+        /// </summary>
+        internal static string ProPlans_BillingSixMonths {
+            get {
+                return ResourceManager.GetString("ProPlans.BillingSixMonths", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to yearly.
+        /// </summary>
+        internal static string ProPlans_BillingYearly {
+            get {
+                return ResourceManager.GetString("ProPlans.BillingYearly", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0}d {1}h.
+        /// </summary>
+        internal static string ProPlans_CountdownDaysHours {
+            get {
+                return ResourceManager.GetString("ProPlans.CountdownDaysHours", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0}h {1}m.
+        /// </summary>
+        internal static string ProPlans_CountdownHoursMinutes {
+            get {
+                return ResourceManager.GetString("ProPlans.CountdownHoursMinutes", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Current.
+        /// </summary>
+        internal static string ProPlans_CurrentTag {
+            get {
+                return ResourceManager.GetString("ProPlans.CurrentTag", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} fleet aircraft.
+        /// </summary>
+        internal static string ProPlans_DeltaFleet {
+            get {
+                return ResourceManager.GetString("ProPlans.DeltaFleet", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} Lift every month.
+        /// </summary>
+        internal static string ProPlans_DeltaLift {
+            get {
+                return ResourceManager.GetString("ProPlans.DeltaLift", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} Lifts every month.
+        /// </summary>
+        internal static string ProPlans_DeltaLifts {
+            get {
+                return ResourceManager.GetString("ProPlans.DeltaLifts", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your Grade {0} awaits.
+        /// </summary>
+        internal static string ProPlans_HeadlineGrade {
+            get {
+                return ResourceManager.GetString("ProPlans.HeadlineGrade", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your next flight awaits.
+        /// </summary>
+        internal static string ProPlans_HeadlineNextFlight {
+            get {
+                return ResourceManager.GetString("ProPlans.HeadlineNextFlight", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to The whole world awaits.
+        /// </summary>
+        internal static string ProPlans_HeadlineWorld {
+            get {
+                return ResourceManager.GetString("ProPlans.HeadlineWorld", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No Ultra HD scenery.
+        /// </summary>
+        internal static string ProPlans_ImageryNone {
+            get {
+                return ResourceManager.GetString("ProPlans.ImageryNone", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Ultra HD scenery.
+        /// </summary>
+        internal static string ProPlans_ImageryShort {
+            get {
+                return ResourceManager.GetString("ProPlans.ImageryShort", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Logo and banner.
+        /// </summary>
+        internal static string ProPlans_LogoAndBanner {
+            get {
+                return ResourceManager.GetString("ProPlans.LogoAndBanner", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to No logo or banner.
+        /// </summary>
+        internal static string ProPlans_LogoAndBannerNone {
+            get {
+                return ResourceManager.GetString("ProPlans.LogoAndBannerNone", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Monthly billing only.
+        /// </summary>
+        internal static string ProPlans_MonthlyOnly {
+            get {
+                return ResourceManager.GetString("ProPlans.MonthlyOnly", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} is monthly only.
+        /// </summary>
+        internal static string ProPlans_MonthlyOnlyNotice {
+            get {
+                return ResourceManager.GetString("ProPlans.MonthlyOnlyNotice", resourceCulture);
+            }
+        }
+
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} · Renews automatically · Cancel anytime.
+        /// </summary>
+        internal static string ProPlans_NoteAutoRenew {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteAutoRenew", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} for the first {1}, then {2} · Renews automatically · Cancel anytime.
+        /// </summary>
+        internal static string ProPlans_NoteDiscount {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteDiscount", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} stays until {1}. {2} starts then at {3}..
+        /// </summary>
+        internal static string ProPlans_NoteDowngrade {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteDowngrade", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} stays until your next renewal. {1} starts then at {2}..
+        /// </summary>
+        internal static string ProPlans_NoteDowngradeNoDate {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteDowngradeNoDate", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} from {1} · Renews automatically.
+        /// </summary>
+        internal static string ProPlans_NoteFromDate {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteFromDate", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Renews every {0} until you cancel. Cancel any time in your store settings..
+        /// </summary>
+        internal static string ProPlans_NoteNew {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteNew", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Starts at your next renewal on {0}..
+        /// </summary>
+        internal static string ProPlans_NoteRenewalOn {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteRenewalOn", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Renews on {0}..
+        /// </summary>
+        internal static string ProPlans_NoteRenewsOn {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteRenewsOn", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} days free, then {1} · Renews automatically · Cancel anytime.
+        /// </summary>
+        internal static string ProPlans_NoteTrial {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteTrial", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Starts now. The store refunds or credits the time left on {0}..
+        /// </summary>
+        internal static string ProPlans_NoteUpgrade {
+            get {
+                return ResourceManager.GetString("ProPlans.NoteUpgrade", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Offer ends in {0}.
+        /// </summary>
+        internal static string ProPlans_OfferEndsIn {
+            get {
+                return ResourceManager.GetString("ProPlans.OfferEndsIn", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Offer ends {0}.
+        /// </summary>
+        internal static string ProPlans_OfferEndsOn {
+            get {
+                return ResourceManager.GetString("ProPlans.OfferEndsOn", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} days free.
+        /// </summary>
+        internal static string ProPlans_OfferFreeDays {
+            get {
+                return ResourceManager.GetString("ProPlans.OfferFreeDays", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pay yearly and save {0}.
+        /// </summary>
+        internal static string ProPlans_PayYearlySave {
+            get {
+                return ResourceManager.GetString("ProPlans.PayYearlySave", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} ({1}).
+        /// </summary>
+        internal static string ProPlans_PlanWithPeriod {
+            get {
+                return ResourceManager.GetString("ProPlans.PlanWithPeriod", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0}/mo.
+        /// </summary>
+        internal static string ProPlans_PriceMonthShort {
+            get {
+                return ResourceManager.GetString("ProPlans.PriceMonthShort", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0}/{1}.
+        /// </summary>
+        internal static string ProPlans_PricePerPeriod {
+            get {
+                return ResourceManager.GetString("ProPlans.PricePerPeriod", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0}/6 mo.
+        /// </summary>
+        internal static string ProPlans_PriceSixMonthsShort {
+            get {
+                return ResourceManager.GetString("ProPlans.PriceSixMonthsShort", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0}/yr.
+        /// </summary>
+        internal static string ProPlans_PriceYearShort {
+            get {
+                return ResourceManager.GetString("ProPlans.PriceYearShort", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Pro + Lifts.
+        /// </summary>
+        internal static string ProPlans_ProPlusLifts {
+            get {
+                return ResourceManager.GetString("ProPlans.ProPlusLifts", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to + Ultra HD scenery · {0} Lifts a month.
+        /// </summary>
+        internal static string ProPlans_RowHdLifts {
+            get {
+                return ResourceManager.GetString("ProPlans.RowHdLifts", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ultra HD · {0} Lifts a month.
+        /// </summary>
+        internal static string ProPlans_RowImageryLifts {
+            get {
+                return ResourceManager.GetString("ProPlans.RowImageryLifts", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} Lifts a month.
+        /// </summary>
+        internal static string ProPlans_RowLifts {
+            get {
+                return ResourceManager.GetString("ProPlans.RowLifts", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Save {0} a year.
+        /// </summary>
+        internal static string ProPlans_SaveAYear {
+            get {
+                return ResourceManager.GetString("ProPlans.SaveAYear", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to −{0}%.
+        /// </summary>
+        internal static string ProPlans_SavingBadge {
+            get {
+                return ResourceManager.GetString("ProPlans.SavingBadge", resourceCulture);
+            }
+        }
+        
+
+        /// <summary>
+        ///   Looks up a localized string similar to See where.
+        /// </summary>
+        internal static string ProPlans_SeeWhere {
+            get {
+                return ResourceManager.GetString("ProPlans.SeeWhere", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Air Traffic Control.
+        /// </summary>
+        internal static string ProPlans_SlideControllers {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideControllers", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to From major hubs to small airfields. More than 2,000 have 3D buildings..
+        /// </summary>
+        internal static string ProPlans_SlideDetailAirports {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideDetailAirports", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Get clearances from controllers, from taxi to landing..
+        /// </summary>
+        internal static string ProPlans_SlideDetailAtc {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideDetailAtc", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Close the app in cruise. Your flight continues, and you come back to land it..
+        /// </summary>
+        internal static string ProPlans_SlideDetailAutopilot {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideDetailAutopilot", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your position, traffic and flight plan, live on the map in your EFB app..
+        /// </summary>
+        internal static string ProPlans_SlideDetailEfb {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideDetailEfb", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to From the A380 to the F-22, with more than 1,000 liveries to fly..
+        /// </summary>
+        internal static string ProPlans_SlideDetailFleet {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideDetailFleet", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Join thousands of pilots on the Casual, Training and Expert servers..
+        /// </summary>
+        internal static string ProPlans_SlideDetailLive {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideDetailLive", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fly anywhere on the planet, over satellite imagery and real terrain..
+        /// </summary>
+        internal static string ProPlans_SlideDetailScenery {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideDetailScenery", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fly with real pilots.
+        /// </summary>
+        internal static string ProPlans_SlideLivePilots {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideLivePilots", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Fly together on the Casual, Training and Expert servers..
+        /// </summary>
+        internal static string ProPlans_SlideDetailLiveCount {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideDetailLiveCount", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to {0} pilots at once.
+        /// </summary>
+        internal static string ProPlans_SlideLivePilotsCount {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideLivePilotsCount", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} aircraft.
+        /// </summary>
+        internal static string ProPlans_SlideProAircraft {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideProAircraft", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ultra HD.
+        /// </summary>
+        internal static string ProPlans_SlideUltraHd {
+            get {
+                return ResourceManager.GetString("ProPlans.SlideUltraHd", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Start free trial.
+        /// </summary>
+        internal static string ProPlans_StartFreeTrial {
+            get {
+                return ResourceManager.GetString("ProPlans.StartFreeTrial", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Start {0}.
+        /// </summary>
+        internal static string ProPlans_StartPlan {
+            get {
+                return ResourceManager.GetString("ProPlans.StartPlan", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Starts at your next renewal.
+        /// </summary>
+        internal static string ProPlans_StartsAtRenewal {
+            get {
+                return ResourceManager.GetString("ProPlans.StartsAtRenewal", resourceCulture);
+            }
+        }
+        
+
+
+
+        /// <summary>
+        ///   Looks up a localized string similar to Subscribe.
+        /// </summary>
+        internal static string ProPlans_Subscribe {
+            get {
+                return ResourceManager.GetString("ProPlans.Subscribe", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Subscribe to {0}.
+        /// </summary>
+        internal static string ProPlans_SubscribeTo {
+            get {
+                return ResourceManager.GetString("ProPlans.SubscribeTo", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Every plan includes all Pro features. Plans with Lifts add Ultra HD scenery and Lifts every month..
+        /// </summary>
+        internal static string ProPlans_Subtitle {
+            get {
+                return ResourceManager.GetString("ProPlans.Subtitle", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Switch plan.
+        /// </summary>
+        internal static string ProPlans_Switch {
+            get {
+                return ResourceManager.GetString("ProPlans.Switch", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Switch to {0} billing.
+        /// </summary>
+        internal static string ProPlans_SwitchBilling {
+            get {
+                return ResourceManager.GetString("ProPlans.SwitchBilling", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Switch to {0}.
+        /// </summary>
+        internal static string ProPlans_SwitchTo {
+            get {
+                return ResourceManager.GetString("ProPlans.SwitchTo", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Choose your Pro plan.
+        /// </summary>
+        internal static string ProPlans_Title {
+            get {
+                return ResourceManager.GetString("ProPlans.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Sharper ground imagery in selected regions..
+        /// </summary>
+        internal static string ProPlans_UltraHdDetail {
+            get {
+                return ResourceManager.GetString("ProPlans.UltraHdDetail", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Upgrade.
+        /// </summary>
+        internal static string ProPlans_Upgrade {
+            get {
+                return ResourceManager.GetString("ProPlans.Upgrade", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Upgrade to {0}.
+        /// </summary>
+        internal static string ProPlans_UpgradeTo {
+            get {
+                return ResourceManager.GetString("ProPlans.UpgradeTo", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Billed {0}.
+        /// </summary>
+        internal static string ProPlans_YouHave {
+            get {
+                return ResourceManager.GetString("ProPlans.YouHave", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your current plan.
+        /// </summary>
+        internal static string ProPlans_YourCurrentPlan {
+            get {
+                return ResourceManager.GetString("ProPlans.YourCurrentPlan", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Your plan: {0}.
+        /// </summary>
+        internal static string ProPlans_YourPlan {
+            get {
+                return ResourceManager.GetString("ProPlans.YourPlan", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Failed to retrieve any subscription plans.
         /// </summary>
         internal static string ProPlansControl_FailedToRetrieveSubs {
@@ -6721,7 +7383,7 @@ namespace Fds.Framework.EmbeddedResources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Global HD scenery.
+        ///   Looks up a localized string similar to Global scenery.
         /// </summary>
         internal static string RentSubControl_FeatureGlobalHdScenery {
             get {
@@ -11549,7 +12211,7 @@ namespace Fds.Framework.EmbeddedResources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to This Apple ID is linked to this account, which has Pro. You do not need to buy Pro again..
+        ///   Looks up a localized string similar to This Apple Account is linked to this account, which has Pro. You do not need to buy Pro again..
         /// </summary>
         internal static string Paywall_ExistingPro_Description_AppStore {
             get {
