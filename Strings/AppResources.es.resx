@@ -4240,4 +4240,276 @@ Pulsa Cancelar para desactivarlo.</value>
     <value>Abrir ajustes</value>
     <comment>Button that opens the Android settings page of the app. It replaces Continue when Android no longer shows its permission prompt</comment>
   </data>
+  <data name="ProPlans.Title" xml:space="preserve">
+    <value>Elige tu plan Pro</value>
+    <comment>Title of the row in My Lifts that opens the Pro plans</comment>
+  </data>
+  <data name="ProPlans.Subtitle" xml:space="preserve">
+    <value>Todos los planes incluyen todas las funciones Pro. Los planes con Lifts añaden Lifts cada mes.</value>
+    <comment>Subtitle of the Pro plans row in My Lifts</comment>
+  </data>
+  <data name="ProPlans.Subscribe" xml:space="preserve">
+    <value>Suscribirse</value>
+    <comment>Button to subscribe to a Pro plan when the user has no Pro plan</comment>
+  </data>
+  <data name="ProPlans.Upgrade" xml:space="preserve">
+    <value>Mejorar</value>
+    <comment>Button to change to a Pro plan with more lifts</comment>
+  </data>
+  <data name="ProPlans.Switch" xml:space="preserve">
+    <value>Cambiar plan</value>
+    <comment>Button to change to another billing period of the same Pro plan</comment>
+  </data>
+  <data name="ProPlans.StartsAtRenewal" xml:space="preserve">
+    <value>Empieza en tu próxima renovación</value>
+    <comment>Note below a downgrade button: the change starts at the next renewal</comment>
+  </data>
+  <data name="ProPlans.MonthlyOnly" xml:space="preserve">
+    <value>Solo facturación mensual</value>
+    <comment>Note below a price when the plan has no yearly billing</comment>
+  </data>
+  <data name="ProPlans.LogoAndBanner" xml:space="preserve">
+    <value>Logo y banner</value>
+    <comment>Item in a Pro plan column: the organization can show its logo and banner on Live</comment>
+  </data>
+  <data name="ProPlans.LogoAndBannerNone" xml:space="preserve">
+    <value>Sin logo ni banner</value>
+    <comment>Item in a Pro plan column when the plan does not give a logo and banner</comment>
+  </data>
+  <data name="ProPlans.BillingMonthly" xml:space="preserve">
+    <value>mensual</value>
+    <comment>Billing period adjective, used in 'Switch to {0} billing' and 'Pro ({0})'</comment>
+  </data>
+  <data name="ProPlans.BillingSixMonths" xml:space="preserve">
+    <value>semestral</value>
+    <comment>Billing period adjective for 6 months</comment>
+  </data>
+  <data name="ProPlans.BillingYearly" xml:space="preserve">
+    <value>anual</value>
+    <comment>Billing period adjective for a year</comment>
+  </data>
+  <data name="ProPlans.CurrentTag" xml:space="preserve">
+    <value>Actual</value>
+    <comment>Tag on the user's current plan</comment>
+  </data>
+  <data name="ProPlans.DeltaFleet" xml:space="preserve">
+    <value>{0} aviones de flota</value>
+    <comment>Change line: fleet aircraft gained or lost. {0} is a signed number such as +2</comment>
+  </data>
+  <data name="ProPlans.DeltaLifts" xml:space="preserve">
+    <value>{0} Lifts cada mes</value>
+    <comment>Change line: Lifts gained or lost every month. {0} is a signed number such as +8</comment>
+  </data>
+  <data name="ProPlans.NoteDowngrade" xml:space="preserve">
+    <value>{0} sigue hasta el {1}. Después empieza {2} a {3}.</value>
+    <comment>Note under the button for a downgrade. {0} current plan, {1} renewal date, {2} new plan, {3} price per period</comment>
+  </data>
+  <data name="ProPlans.NoteDowngradeNoDate" xml:space="preserve">
+    <value>{0} sigue hasta tu próxima renovación. Después empieza {1} a {2}.</value>
+    <comment>Note under the button for a downgrade when the renewal date is not known. {0} current plan, {1} new plan, {2} price per period</comment>
+  </data>
+  <data name="ProPlans.NoteNew" xml:space="preserve">
+    <value>Se renueva cada {0} hasta que canceles. Cancela cuando quieras en los ajustes de tu tienda.</value>
+    <comment>Note under the subscribe button. {0} is a period noun: month, 6 months, year</comment>
+  </data>
+  <data name="ProPlans.NoteRenewalOn" xml:space="preserve">
+    <value>Empieza en tu próxima renovación el {0}.</value>
+    <comment>Note under the button for a billing period change. {0} is the renewal date</comment>
+  </data>
+  <data name="ProPlans.NoteRenewsOn" xml:space="preserve">
+    <value>Se renueva el {0}.</value>
+    <comment>Note under the disabled button of the current plan. {0} is the renewal date</comment>
+  </data>
+  <data name="ProPlans.NoteUpgrade" xml:space="preserve">
+    <value>Empieza ahora. Recibes crédito por el tiempo que queda de {0}.</value>
+    <comment>Note under the upgrade button. {0} is the current plan</comment>
+  </data>
+  <data name="ProPlans.PlanWithPeriod" xml:space="preserve">
+    <value>{0} ({1})</value>
+    <comment>A plan with its billing period, for example 'Pro (yearly)'</comment>
+  </data>
+  <data name="ProPlans.PricePerPeriod" xml:space="preserve">
+    <value>{0}/{1}</value>
+    <comment>A price per period, for example '$79.99/year'</comment>
+  </data>
+  <data name="ProPlans.RowLifts" xml:space="preserve">
+    <value>{0} Lifts al mes</value>
+    <comment>Plan row: Lifts every month. {0} is the number</comment>
+  </data>
+  <data name="ProPlans.SaveAYear" xml:space="preserve">
+    <value>Ahorra {0} al año</value>
+    <comment>Change line: money saved every year. {0} is an amount</comment>
+  </data>
+  <data name="ProPlans.SubscribeTo" xml:space="preserve">
+    <value>Suscribirse a {0}</value>
+    <comment>Button: subscribe to a plan. {0} is the plan name</comment>
+  </data>
+  <data name="ProPlans.SwitchBilling" xml:space="preserve">
+    <value>Cambiar a facturación {0}</value>
+    <comment>Button: change the billing period. {0} is monthly, 6-month or yearly</comment>
+  </data>
+  <data name="ProPlans.SwitchTo" xml:space="preserve">
+    <value>Cambiar a {0}</value>
+    <comment>Button: change to a smaller plan. {0} is the plan name</comment>
+  </data>
+  <data name="ProPlans.UpgradeTo" xml:space="preserve">
+    <value>Mejorar a {0}</value>
+    <comment>Button: change to a bigger plan. {0} is the plan name</comment>
+  </data>
+  <data name="ProPlans.YourCurrentPlan" xml:space="preserve">
+    <value>Tu plan actual</value>
+    <comment>Disabled button on the user's current plan</comment>
+  </data>
+  <data name="ProPlans.YourPlan" xml:space="preserve">
+    <value>Tu plan: {0}</value>
+    <comment>Chip in the header with the user's plan. {0} is the plan name</comment>
+  </data>
+  <data name="ProPlans.SavingBadge" xml:space="preserve">
+    <value>−{0} %</value>
+    <comment>Saving badge on a billing period segment. {0} is a percentage. Keep it short</comment>
+  </data>
+  <data name="ProPlans.YouHave" xml:space="preserve">
+    <value>Tienes facturación {0}</value>
+    <comment>Tag on the user's plan when they pay for another period. {0} is a billing period adjective (monthly, 6-month, yearly)</comment>
+  </data>
+  <data name="ProPlans.PayYearlySave" xml:space="preserve">
+    <value>Paga al año y ahorra {0}</value>
+    <comment>Button under the buy button when Monthly is selected. A tap selects Yearly. {0} is an amount</comment>
+  </data>
+  <data name="ProPlans.ImageryShort" xml:space="preserve">
+    <value>Imágenes Ultra HD</value>
+    <comment>Change line on the paywall: the new plan adds the higher resolution imagery. Keep it short</comment>
+  </data>
+  <data name="ProPlans.ImageryNone" xml:space="preserve">
+    <value>Sin imágenes Ultra HD</value>
+    <comment>Change line on the paywall: the new plan removes the higher resolution imagery. Keep it short</comment>
+  </data>
+  <data name="ProPlans.RowImageryLifts" xml:space="preserve">
+    <value>Ultra HD · {0} Lifts al mes</value>
+    <comment>Subtitle of a Pro + Lifts plan row. {0} is the number of Lifts. Keep it short</comment>
+  </data>
+  <data name="ProPlans.ProPlusLifts" xml:space="preserve">
+    <value>Pro + Lifts</value>
+    <comment>Label on the imagery comparison picture: all Pro + Lifts plans. Keep the product names</comment>
+  </data>
+  <data name="ProPlans.HeadlineGrade" xml:space="preserve">
+    <value>Tu Grado {0} te espera</value>
+    <comment>Paywall headline for a player who had Pro before. {0} is the grade number. Use the same word as Global.Grade. One line</comment>
+  </data>
+  <data name="ProPlans.MonthlyOnlyNotice" xml:space="preserve">
+    <value>{0} solo es mensual</value>
+    <comment>Shown for a few seconds when the billing period changes to Monthly by itself. {0} is a plan name such as Pro Platinum</comment>
+  </data>
+  <data name="ProPlans.NoteAutoRenew" xml:space="preserve">
+    <value>{0} · Se renueva automáticamente · Cancela cuando quieras</value>
+    <comment>Note under the paywall button. {0} is the price and period, such as $79.99/year. Must say that it renews automatically</comment>
+  </data>
+  <data name="ProPlans.NoteFromDate" xml:space="preserve">
+    <value>{0} desde el {1}</value>
+    <comment>Note under the paywall button when the billing period changes at the next renewal. {0} is the price and period, {1} is a date</comment>
+  </data>
+  <data name="ProPlans.PriceMonthShort" xml:space="preserve">
+    <value>{0}/mes</value>
+    <comment>Short price per month in a plan row. {0} is the price. Keep it short</comment>
+  </data>
+  <data name="ProPlans.PriceSixMonthsShort" xml:space="preserve">
+    <value>{0}/6 meses</value>
+    <comment>Short price per 6 months in a plan row. {0} is the price. Keep it short</comment>
+  </data>
+  <data name="ProPlans.PriceYearShort" xml:space="preserve">
+    <value>{0}/año</value>
+    <comment>Short price per year in a plan row. {0} is the price. Keep it short</comment>
+  </data>
+  <data name="ProPlans.RowHdLifts" xml:space="preserve">
+    <value>+ Ultra HD · {0} Lifts</value>
+    <comment>Line of a Pro + Lifts plan row. {0} is the number of Lifts. Must fit on one line on a phone</comment>
+  </data>
+  <data name="ProPlans.SlideControllers" xml:space="preserve">
+    <value>Controladores reales</value>
+    <comment>Paywall slide headline: real people control the traffic on Live. 2 to 4 words</comment>
+  </data>
+  <data name="ProPlans.SlideLivePilots" xml:space="preserve">
+    <value>Vuela con pilotos reales</value>
+    <comment>Paywall slide headline: Live multiplayer with real pilots. 2 to 4 words</comment>
+  </data>
+  <data name="ProPlans.StartPlan" xml:space="preserve">
+    <value>Empezar {0}</value>
+    <comment>Paywall button. {0} is a plan name such as Pro</comment>
+  </data>
+  <data name="ProPlans.SlideProAircraft" xml:space="preserve">
+    <value>{0} aviones Pro</value>
+    <comment>Paywall slide headline. {0} is a number such as 85+</comment>
+  </data>
+  <data name="ProPlans.SlideUltraHd" xml:space="preserve">
+    <value>Ultra HD</value>
+    <comment>Paywall headline over the before/after imagery picture: the Ultra HD imagery that comes with the Pro + Lifts plans. Keep Ultra HD as in the product name</comment>
+  </data>
+  <data name="ProPlans.SlideDetailAtc" xml:space="preserve">
+    <value>Personas reales controlan el tráfico y te dan autorizaciones, del rodaje al aterrizaje.</value>
+    <comment>Line under the paywall slide headline for Live air traffic control. One short sentence</comment>
+  </data>
+  <data name="ProPlans.SlideDetailAutopilot" xml:space="preserve">
+    <value>Modos avanzados de piloto automático que vuelan tu plan y alivian los vuelos largos.</value>
+    <comment>Line under the paywall slide headline for AutoPilot+. One short sentence</comment>
+  </data>
+  <data name="ProPlans.SlideDetailEfb" xml:space="preserve">
+    <value>Conecta tu app EFB con Infinite Flight y ten tus cartas y tu plan de vuelo a mano.</value>
+    <comment>Line under the paywall slide headline for EFB integration. One short sentence</comment>
+  </data>
+  <data name="ProPlans.SlideDetailFleet" xml:space="preserve">
+    <value>Aviones comerciales, jets ejecutivos, avionetas y más, con más de 1.000 libreas.</value>
+    <comment>Line under the paywall slide headline for the Pro aircraft count. One short sentence</comment>
+  </data>
+  <data name="ProPlans.SlideDetailLive" xml:space="preserve">
+    <value>Comparte el cielo con pilotos de todo el mundo, en servidores para cada nivel.</value>
+    <comment>Line under the paywall slide headline for Live multiplayer. One short sentence</comment>
+  </data>
+  <data name="ProPlans.SlideDetailScenery" xml:space="preserve">
+    <value>Imágenes satelitales de todo el planeta, terreno real y más de 27.000 aeropuertos.</value>
+    <comment>Line under the paywall slide headline for Global HD scenery. One short sentence</comment>
+  </data>
+  <data name="ProPlans.SeeWhere" xml:space="preserve">
+    <value>Ver dónde</value>
+    <comment>Link after the Ultra HD detail line on the paywall: opens a page that shows where Ultra HD imagery is available. Keep it short</comment>
+  </data>
+  <data name="ProPlans.UltraHdDetail" xml:space="preserve">
+    <value>Más detalle del terreno en regiones seleccionadas: ciudades y aeropuertos más reales.</value>
+    <comment>Line under the Ultra HD headline on the paywall imagery picture. Keep Ultra HD as in the product name if it appears</comment>
+  </data>
+  <data name="ProPlans.CountdownDaysHours" xml:space="preserve">
+    <value>{0} d {1} h</value>
+    <comment>Short time left for an offer. {0} is days, {1} is hours. Keep it very short</comment>
+  </data>
+  <data name="ProPlans.CountdownHoursMinutes" xml:space="preserve">
+    <value>{0} h {1} min</value>
+    <comment>Short time left for an offer. {0} is hours, {1} is minutes. Keep it very short</comment>
+  </data>
+  <data name="ProPlans.NoteDiscount" xml:space="preserve">
+    <value>{0} el primer {1}, después {2} · Se renueva automáticamente · Cancela cuando quieras</value>
+    <comment>Note under the paywall button for a discount offer. {0} is the offer price, {1} is the period (year or month), {2} is the regular price and period. Must say it renews</comment>
+  </data>
+  <data name="ProPlans.NoteTrial" xml:space="preserve">
+    <value>{0} días gratis, después {1} · Se renueva automáticamente · Cancela cuando quieras</value>
+    <comment>Note under the paywall button for a free trial. {0} is the number of days, {1} is the price and period after the trial. Must say it renews</comment>
+  </data>
+  <data name="ProPlans.OfferEndsIn" xml:space="preserve">
+    <value>La oferta termina en {0}</value>
+    <comment>Line on the paywall for a limited-time offer. {0} is the time left, such as 2d 14h</comment>
+  </data>
+  <data name="ProPlans.OfferEndsOn" xml:space="preserve">
+    <value>La oferta termina el {0}</value>
+    <comment>Line on the paywall for a limited-time offer. {0} is a short date, such as Dec 31</comment>
+  </data>
+  <data name="ProPlans.OfferFreeDays" xml:space="preserve">
+    <value>{0} días gratis</value>
+    <comment>Green chip on a plan row for a free trial. {0} is the number of days</comment>
+  </data>
+  <data name="ProPlans.SlideDetailAirports" xml:space="preserve">
+    <value>De grandes hubs a pequeños aeródromos, muchos con edificios 3D y pasarelas.</value>
+    <comment>Line under the paywall slide headline 27,000+ airports. One short sentence</comment>
+  </data>
+  <data name="ProPlans.StartFreeTrial" xml:space="preserve">
+    <value>Empezar prueba gratis</value>
+    <comment>Paywall button for a free trial</comment>
+  </data>
 </root>
