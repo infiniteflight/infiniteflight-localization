@@ -3606,4 +3606,205 @@ Check map for more information</comment>
     <value>Начать бесплатный период</value>
     <comment>Paywall button for a free trial</comment>
   </data>
+  <data name="ContentUpdate.FreeTitle" xml:space="preserve">
+    <value>Изменения бесплатного контента</value>
+  </data>
+  <data name="ContentUpdate.PriceTitle" xml:space="preserve">
+    <value>Новая цена Pro</value>
+  </data>
+  <data name="ContentUpdate.YourContent" xml:space="preserve">
+    <value>Ваш бесплатный контент</value>
+  </data>
+  <data name="ContentUpdate.SignedIn" xml:space="preserve">
+    <value>Вход выполнен</value>
+  </data>
+  <data name="ContentUpdate.SignedInAs" xml:space="preserve">
+    <value>Вы вошли как {0}</value>
+  </data>
+  <data name="ContentUpdate.Restored" xml:space="preserve">
+    <value>Прежние самолёты и регионы восстановлены.</value>
+  </data>
+  <data name="ContentUpdate.NoMore" xml:space="preserve">
+    <value>Другого бесплатного контента нет.</value>
+  </data>
+  <data name="ContentUpdate.Blog" xml:space="preserve">
+    <value>Читать в блоге</value>
+  </data>
+  <data name="ContentUpdate.Continue" xml:space="preserve">
+    <value>К свободному полёту</value>
+  </data>
+  <data name="ContentUpdate.Opening" xml:space="preserve">
+    <value>Открываем…</value>
+  </data>
+  <data name="ContentUpdate.ReviewPlay" xml:space="preserve">
+    <value>Цена в Google Play</value>
+  </data>
+  <data name="ContentUpdate.ReviewApple" xml:space="preserve">
+    <value>Цена в App Store</value>
+  </data>
+  <data name="ContentUpdate.ReviewPrice" xml:space="preserve">
+    <value>Проверить цену</value>
+  </data>
+  <data name="ContentUpdate.Later" xml:space="preserve">
+    <value>Позже</value>
+  </data>
+  <data name="ContentUpdate.ManagePlay" xml:space="preserve">
+    <value>Управление или отмена в Google Play</value>
+  </data>
+  <data name="ContentUpdate.ManageBilling" xml:space="preserve">
+    <value>Управление оплатой</value>
+  </data>
+  <data name="ContentUpdate.ManageApple" xml:space="preserve">
+    <value>Управление подпиской в App Store</value>
+  </data>
+  <data name="ContentUpdate.KeepAircraft" xml:space="preserve">
+    <value>Бесплатные самолёты остаются</value>
+  </data>
+  <data name="ContentUpdate.StarterAircraft" xml:space="preserve">
+    <value>3 бесплатных самолёта</value>
+  </data>
+  <data name="ContentUpdate.Fleet" xml:space="preserve">
+    <value>В вашем парке теперь есть 737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.StarterList" xml:space="preserve">
+    <value>Cessna 172, A-10 и 737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.Regions" xml:space="preserve">
+    <value>8 бесплатных регионов</value>
+  </data>
+  <data name="ContentUpdate.Region" xml:space="preserve">
+    <value>1 бесплатный регион · Сан-Франциско</value>
+  </data>
+  <data name="ContentUpdate.California" xml:space="preserve">
+    <value>Калифорния теперь от Сакраменто до Монтерея.</value>
+  </data>
+  <data name="ContentUpdate.Route" xml:space="preserve">
+    <value>Летайте от Сакраменто до Монтерея.</value>
+  </data>
+  <data name="ContentUpdate.OtherRegions" xml:space="preserve">
+    <value>Остальные семь регионов не изменились.</value>
+  </data>
+  <data name="ContentUpdate.NeedsPro" xml:space="preserve">
+    <value>Для других регионов нужен Pro.</value>
+  </data>
+  <data name="ContentUpdate.RegionName" xml:space="preserve">
+    <value>Регион Сан-Франциско</value>
+  </data>
+  <data name="ContentUpdate.FreeUhd" xml:space="preserve">
+    <value>Бесплатно в зоне покрытия.</value>
+  </data>
+  <data name="ContentUpdate.SelectRegions" xml:space="preserve">
+    <value>В отдельных регионах.</value>
+  </data>
+  <data name="ContentUpdate.Coverage" xml:space="preserve">
+    <value>Покрытие</value>
+  </data>
+  <data name="ContentUpdate.AppleSheet" xml:space="preserve">
+    <value>Проверьте новую цену здесь, в окне App Store.</value>
+  </data>
+  <data name="ContentUpdate.Clouds" xml:space="preserve">
+    <value>Объёмные облака</value>
+  </data>
+  <data name="ContentUpdate.Weather" xml:space="preserve">
+    <value>Облака меняются вместе с реальной погодой.</value>
+  </data>
+  <data name="ContentUpdate.Buildings" xml:space="preserve">
+    <value>В отдельных регионах видны</value>
+  </data>
+  <data name="ContentUpdate.SelectAreas" xml:space="preserve">
+    <value>отдельные здания и дороги.</value>
+  </data>
+  <data name="ContentUpdate.Aircraft" xml:space="preserve">
+    <value>Обновлённые самолёты</value>
+  </data>
+  <data name="ContentUpdate.FleetDetails" xml:space="preserve">
+    <value>Оцените улучшения во всём парке.</value>
+  </data>
+  <data name="ContentUpdate.Lighting" xml:space="preserve">
+    <value>Улучшенное ночное освещение</value>
+  </data>
+  <data name="ContentUpdate.Lights" xml:space="preserve">
+    <value>Огни самолётов освещают всё вокруг.</value>
+  </data>
+  <data name="ContentUpdate.WhatsNew" xml:space="preserve">
+    <value>Что нового</value>
+  </data>
+  <data name="ContentUpdate.UpdatedFleet" xml:space="preserve">
+    <value>Обновления всего парка</value>
+  </data>
+  <data name="ContentUpdate.CurrentPrice" xml:space="preserve">
+    <value>Текущая цена</value>
+  </data>
+  <data name="ContentUpdate.NewPrice" xml:space="preserve">
+    <value>Новая цена</value>
+  </data>
+  <data name="ContentUpdate.ReviewBefore" xml:space="preserve">
+    <value>Проверьте цену до {0}.</value>
+  </data>
+  <data name="ContentUpdate.ChangeDate" xml:space="preserve">
+    <value>Цена изменится {0}.</value>
+  </data>
+  <data name="ContentUpdate.EndDate" xml:space="preserve">
+    <value>Без подтверждения Pro закончится {0}.</value>
+  </data>
+  <data name="ContentUpdate.Automatic" xml:space="preserve">
+    <value>Pro продлится автоматически по новой цене.</value>
+  </data>
+  <data name="ContentUpdate.CancelWeb" xml:space="preserve">
+    <value>Для отмены откройте управление оплатой до {0}.</value>
+  </data>
+  <data name="ContentUpdate.CancelApple" xml:space="preserve">
+    <value>Отменить можно в App Store до {0}.</value>
+  </data>
+  <data name="ContentUpdate.CancelPlay" xml:space="preserve">
+    <value>Отменить можно в Google Play до {0}.</value>
+  </data>
+  <data name="ContentUpdate.AcceptPlay" xml:space="preserve">
+    <value>Чтобы сохранить Pro, примите цену Google Play.</value>
+  </data>
+  <data name="ContentUpdate.AcceptApple" xml:space="preserve">
+    <value>Чтобы сохранить Pro, примите цену App Store.</value>
+  </data>
+  <data name="ContentUpdate.ApplePopup" xml:space="preserve">
+    <value>Окно откроется здесь, в Infinite Flight.</value>
+  </data>
+  <data name="ContentUpdate.OpenSubscriptions" xml:space="preserve">
+    <value>Откройте раздел «Подписки» в Google Play.</value>
+  </data>
+  <data name="ContentUpdate.OpenPlay" xml:space="preserve">
+    <value>Откроется приложение Google Play.</value>
+  </data>
+  <data name="ContentUpdate.PlayPopup" xml:space="preserve">
+    <value>Здесь появится окно или откроется Google Play.</value>
+  </data>
+  <data name="ContentUpdate.Week" xml:space="preserve">
+    <value>{0} / нед.</value>
+  </data>
+  <data name="ContentUpdate.FourWeeks" xml:space="preserve">
+    <value>{0} / 4 нед.</value>
+  </data>
+  <data name="ContentUpdate.Month" xml:space="preserve">
+    <value>{0} / мес.</value>
+  </data>
+  <data name="ContentUpdate.Quarter" xml:space="preserve">
+    <value>{0} / 3 мес.</value>
+  </data>
+  <data name="ContentUpdate.HalfYear" xml:space="preserve">
+    <value>{0} / 6 мес.</value>
+  </data>
+  <data name="ContentUpdate.Year" xml:space="preserve">
+    <value>{0} / год</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Title" xml:space="preserve">
+    <value>Уже есть аккаунт?</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Message" xml:space="preserve">
+    <value>Войдите, чтобы добавить покупку в аккаунт. Чтобы создать новый, нажмите «Продолжить».</value>
+  </data>
+  <data name="PurchaseAccountPrompt.SignIn" xml:space="preserve">
+    <value>Войти</value>
+  </data>
+  <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
+    <value>Продолжить</value>
+  </data>
 </root>

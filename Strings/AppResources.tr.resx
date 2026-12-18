@@ -3768,4 +3768,205 @@ Google Play Abonelik Merkezi'nde istediğiniz zaman iptal edebilirsiniz.</value>
     <value>Ücretsiz denemeyi başlat</value>
     <comment>Paywall button for a free trial</comment>
   </data>
+  <data name="ContentUpdate.FreeTitle" xml:space="preserve">
+    <value>Ücretsiz içerik değişiklikleri</value>
+  </data>
+  <data name="ContentUpdate.PriceTitle" xml:space="preserve">
+    <value>Pro fiyat değişikliği</value>
+  </data>
+  <data name="ContentUpdate.YourContent" xml:space="preserve">
+    <value>Ücretsiz içeriğin</value>
+  </data>
+  <data name="ContentUpdate.SignedIn" xml:space="preserve">
+    <value>Oturum açıldı</value>
+  </data>
+  <data name="ContentUpdate.SignedInAs" xml:space="preserve">
+    <value>Oturum açıldı ({0})</value>
+  </data>
+  <data name="ContentUpdate.Restored" xml:space="preserve">
+    <value>Eski uçakların ve bölgelerin geri yüklendi.</value>
+  </data>
+  <data name="ContentUpdate.NoMore" xml:space="preserve">
+    <value>Başka ücretsiz içerik bulunamadı.</value>
+  </data>
+  <data name="ContentUpdate.Blog" xml:space="preserve">
+    <value>Blog yazısını oku</value>
+  </data>
+  <data name="ContentUpdate.Continue" xml:space="preserve">
+    <value>Serbest Uçuş’a geç</value>
+  </data>
+  <data name="ContentUpdate.Opening" xml:space="preserve">
+    <value>Açılıyor…</value>
+  </data>
+  <data name="ContentUpdate.ReviewPlay" xml:space="preserve">
+    <value>Google Play’de incele</value>
+  </data>
+  <data name="ContentUpdate.ReviewApple" xml:space="preserve">
+    <value>App Store’da incele</value>
+  </data>
+  <data name="ContentUpdate.ReviewPrice" xml:space="preserve">
+    <value>Yeni fiyatı incele</value>
+  </data>
+  <data name="ContentUpdate.Later" xml:space="preserve">
+    <value>Daha sonra</value>
+  </data>
+  <data name="ContentUpdate.ManagePlay" xml:space="preserve">
+    <value>Google Play’de yönet veya iptal et</value>
+  </data>
+  <data name="ContentUpdate.ManageBilling" xml:space="preserve">
+    <value>Faturalandırmayı yönet</value>
+  </data>
+  <data name="ContentUpdate.ManageApple" xml:space="preserve">
+    <value>Aboneliği App Store’da yönet</value>
+  </data>
+  <data name="ContentUpdate.KeepAircraft" xml:space="preserve">
+    <value>Ücretsiz uçakların sende kalır</value>
+  </data>
+  <data name="ContentUpdate.StarterAircraft" xml:space="preserve">
+    <value>3 ücretsiz uçak</value>
+  </data>
+  <data name="ContentUpdate.Fleet" xml:space="preserve">
+    <value>Filona 737-8 MAX eklendi.</value>
+  </data>
+  <data name="ContentUpdate.StarterList" xml:space="preserve">
+    <value>Cessna 172, A-10 ve 737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.Regions" xml:space="preserve">
+    <value>8 ücretsiz bölge</value>
+  </data>
+  <data name="ContentUpdate.Region" xml:space="preserve">
+    <value>1 ücretsiz bölge · San Francisco</value>
+  </data>
+  <data name="ContentUpdate.California" xml:space="preserve">
+    <value>Kaliforniya artık Sacramento ile Monterey arasında.</value>
+  </data>
+  <data name="ContentUpdate.Route" xml:space="preserve">
+    <value>Sacramento’dan Monterey’e uç.</value>
+  </data>
+  <data name="ContentUpdate.OtherRegions" xml:space="preserve">
+    <value>Diğer yedi bölge değişmedi.</value>
+  </data>
+  <data name="ContentUpdate.NeedsPro" xml:space="preserve">
+    <value>Diğer bölgeler için Pro gerekir.</value>
+  </data>
+  <data name="ContentUpdate.RegionName" xml:space="preserve">
+    <value>San Francisco bölgesi</value>
+  </data>
+  <data name="ContentUpdate.FreeUhd" xml:space="preserve">
+    <value>Kapsama alanında ücretsiz.</value>
+  </data>
+  <data name="ContentUpdate.SelectRegions" xml:space="preserve">
+    <value>Belirli bölgelerde.</value>
+  </data>
+  <data name="ContentUpdate.Coverage" xml:space="preserve">
+    <value>Kapsamı gör</value>
+  </data>
+  <data name="ContentUpdate.AppleSheet" xml:space="preserve">
+    <value>Yeni fiyatı buradaki App Store penceresinde incele.</value>
+  </data>
+  <data name="ContentUpdate.Clouds" xml:space="preserve">
+    <value>Hacimsel bulutlar</value>
+  </data>
+  <data name="ContentUpdate.Weather" xml:space="preserve">
+    <value>Bulutlar canlı hava durumuyla eşleşir.</value>
+  </data>
+  <data name="ContentUpdate.Buildings" xml:space="preserve">
+    <value>Belirli bölgelerde binaları ve yolları</value>
+  </data>
+  <data name="ContentUpdate.SelectAreas" xml:space="preserve">
+    <value>tek tek seçebilirsin.</value>
+  </data>
+  <data name="ContentUpdate.Aircraft" xml:space="preserve">
+    <value>Güncellenen uçaklar</value>
+  </data>
+  <data name="ContentUpdate.FleetDetails" xml:space="preserve">
+    <value>Filodaki iyileştirmeleri keşfet.</value>
+  </data>
+  <data name="ContentUpdate.Lighting" xml:space="preserve">
+    <value>Gelişmiş gece aydınlatması</value>
+  </data>
+  <data name="ContentUpdate.Lights" xml:space="preserve">
+    <value>Uçak ışıkları çevreni aydınlatır.</value>
+  </data>
+  <data name="ContentUpdate.WhatsNew" xml:space="preserve">
+    <value>Yenilikler</value>
+  </data>
+  <data name="ContentUpdate.UpdatedFleet" xml:space="preserve">
+    <value>Tüm filoda uçak güncellemeleri</value>
+  </data>
+  <data name="ContentUpdate.CurrentPrice" xml:space="preserve">
+    <value>Mevcut fiyat</value>
+  </data>
+  <data name="ContentUpdate.NewPrice" xml:space="preserve">
+    <value>Yeni fiyat</value>
+  </data>
+  <data name="ContentUpdate.ReviewBefore" xml:space="preserve">
+    <value>Fiyatı {0} tarihinden önce incele.</value>
+  </data>
+  <data name="ContentUpdate.ChangeDate" xml:space="preserve">
+    <value>Fiyat {0} tarihinde değişecek.</value>
+  </data>
+  <data name="ContentUpdate.EndDate" xml:space="preserve">
+    <value>Onaylamazsan Pro {0} tarihinde sona erer.</value>
+  </data>
+  <data name="ContentUpdate.Automatic" xml:space="preserve">
+    <value>Pro yeni fiyattan otomatik olarak yenilenir.</value>
+  </data>
+  <data name="ContentUpdate.CancelWeb" xml:space="preserve">
+    <value>{0} öncesinde faturalandırmadan iptal edebilirsin.</value>
+  </data>
+  <data name="ContentUpdate.CancelApple" xml:space="preserve">
+    <value>{0} öncesinde App Store’dan iptal edebilirsin.</value>
+  </data>
+  <data name="ContentUpdate.CancelPlay" xml:space="preserve">
+    <value>{0} öncesinde Google Play’den iptal edebilirsin.</value>
+  </data>
+  <data name="ContentUpdate.AcceptPlay" xml:space="preserve">
+    <value>Pro için Google Play’in yeni fiyatını kabul et.</value>
+  </data>
+  <data name="ContentUpdate.AcceptApple" xml:space="preserve">
+    <value>Pro için App Store’un yeni fiyatını kabul et.</value>
+  </data>
+  <data name="ContentUpdate.ApplePopup" xml:space="preserve">
+    <value>Infinite Flight’ta bir pencere açılacak.</value>
+  </data>
+  <data name="ContentUpdate.OpenSubscriptions" xml:space="preserve">
+    <value>Play Store’u aç ve Abonelikler’e git.</value>
+  </data>
+  <data name="ContentUpdate.OpenPlay" xml:space="preserve">
+    <value>Play Store uygulaması açılacak.</value>
+  </data>
+  <data name="ContentUpdate.PlayPopup" xml:space="preserve">
+    <value>Burada bir pencere veya Play Store açılacak.</value>
+  </data>
+  <data name="ContentUpdate.Week" xml:space="preserve">
+    <value>{0} / hafta</value>
+  </data>
+  <data name="ContentUpdate.FourWeeks" xml:space="preserve">
+    <value>{0} / 4 hafta</value>
+  </data>
+  <data name="ContentUpdate.Month" xml:space="preserve">
+    <value>{0} / ay</value>
+  </data>
+  <data name="ContentUpdate.Quarter" xml:space="preserve">
+    <value>{0} / 3 ay</value>
+  </data>
+  <data name="ContentUpdate.HalfYear" xml:space="preserve">
+    <value>{0} / 6 ay</value>
+  </data>
+  <data name="ContentUpdate.Year" xml:space="preserve">
+    <value>{0} / yıl</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Title" xml:space="preserve">
+    <value>Hesabın var mı?</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Message" xml:space="preserve">
+    <value>Satın alımını hesabına eklemek için giriş yap. Yeni hesap açmak için Devam et’i seç.</value>
+  </data>
+  <data name="PurchaseAccountPrompt.SignIn" xml:space="preserve">
+    <value>Giriş yap</value>
+  </data>
+  <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
+    <value>Devam et</value>
+  </data>
 </root>

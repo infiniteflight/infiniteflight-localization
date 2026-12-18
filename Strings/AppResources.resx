@@ -5600,4 +5600,206 @@ Press Cancel to turn it off.</value>
     <value>Start free trial</value>
     <comment>Paywall button for a free trial</comment>
   </data>
+  <data name="ContentUpdate.FreeTitle" xml:space="preserve">
+    <value>Changes to free content</value>
+  </data>
+  <data name="ContentUpdate.PriceTitle" xml:space="preserve">
+    <value>Pro price update</value>
+  </data>
+  <data name="ContentUpdate.YourContent" xml:space="preserve">
+    <value>Your free content</value>
+  </data>
+  <data name="ContentUpdate.SignedIn" xml:space="preserve">
+    <value>Signed in</value>
+  </data>
+  <data name="ContentUpdate.SignedInAs" xml:space="preserve">
+    <value>Signed in as {0}</value>
+    <comment>{0} is the account name.</comment>
+  </data>
+  <data name="ContentUpdate.Restored" xml:space="preserve">
+    <value>Your previous aircraft and regions are restored.</value>
+  </data>
+  <data name="ContentUpdate.NoMore" xml:space="preserve">
+    <value>No additional free content was found.</value>
+  </data>
+  <data name="ContentUpdate.Blog" xml:space="preserve">
+    <value>Read the blog post</value>
+  </data>
+  <data name="ContentUpdate.Continue" xml:space="preserve">
+    <value>Continue to Free Flight</value>
+  </data>
+  <data name="ContentUpdate.Opening" xml:space="preserve">
+    <value>Opening…</value>
+  </data>
+  <data name="ContentUpdate.ReviewPlay" xml:space="preserve">
+    <value>Review in Google Play</value>
+  </data>
+  <data name="ContentUpdate.ReviewApple" xml:space="preserve">
+    <value>Review in the App Store</value>
+  </data>
+  <data name="ContentUpdate.ReviewPrice" xml:space="preserve">
+    <value>Review price change</value>
+  </data>
+  <data name="ContentUpdate.Later" xml:space="preserve">
+    <value>Maybe later</value>
+  </data>
+  <data name="ContentUpdate.ManagePlay" xml:space="preserve">
+    <value>Manage or cancel in Google Play</value>
+  </data>
+  <data name="ContentUpdate.ManageBilling" xml:space="preserve">
+    <value>Manage billing</value>
+  </data>
+  <data name="ContentUpdate.ManageApple" xml:space="preserve">
+    <value>Manage subscription in the App Store</value>
+  </data>
+  <data name="ContentUpdate.KeepAircraft" xml:space="preserve">
+    <value>You keep your free aircraft</value>
+  </data>
+  <data name="ContentUpdate.StarterAircraft" xml:space="preserve">
+    <value>3 free aircraft</value>
+  </data>
+  <data name="ContentUpdate.Fleet" xml:space="preserve">
+    <value>Your fleet now includes the 737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.StarterList" xml:space="preserve">
+    <value>Cessna 172, A-10 and 737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.Regions" xml:space="preserve">
+    <value>8 free regions</value>
+  </data>
+  <data name="ContentUpdate.Region" xml:space="preserve">
+    <value>1 free region · San Francisco</value>
+  </data>
+  <data name="ContentUpdate.California" xml:space="preserve">
+    <value>California now runs from Sacramento to Monterey.</value>
+  </data>
+  <data name="ContentUpdate.Route" xml:space="preserve">
+    <value>Fly from Sacramento to Monterey.</value>
+  </data>
+  <data name="ContentUpdate.OtherRegions" xml:space="preserve">
+    <value>Your seven other regions stay the same.</value>
+  </data>
+  <data name="ContentUpdate.NeedsPro" xml:space="preserve">
+    <value>Other regions require Pro.</value>
+  </data>
+  <data name="ContentUpdate.RegionName" xml:space="preserve">
+    <value>San Francisco region</value>
+  </data>
+  <data name="ContentUpdate.FreeUhd" xml:space="preserve">
+    <value>Free where available.</value>
+  </data>
+  <data name="ContentUpdate.SelectRegions" xml:space="preserve">
+    <value>In select regions.</value>
+  </data>
+  <data name="ContentUpdate.Coverage" xml:space="preserve">
+    <value>View coverage</value>
+  </data>
+  <data name="ContentUpdate.AppleSheet" xml:space="preserve">
+    <value>Review the new price in an App Store pop-up here.</value>
+  </data>
+  <data name="ContentUpdate.Clouds" xml:space="preserve">
+    <value>Volumetric clouds</value>
+  </data>
+  <data name="ContentUpdate.Weather" xml:space="preserve">
+    <value>Clouds sync with live weather.</value>
+  </data>
+  <data name="ContentUpdate.Buildings" xml:space="preserve">
+    <value>See individual buildings and roads</value>
+  </data>
+  <data name="ContentUpdate.SelectAreas" xml:space="preserve">
+    <value>in select regions.</value>
+  </data>
+  <data name="ContentUpdate.Aircraft" xml:space="preserve">
+    <value>Updated aircraft</value>
+  </data>
+  <data name="ContentUpdate.FleetDetails" xml:space="preserve">
+    <value>Explore improvements across the fleet.</value>
+  </data>
+  <data name="ContentUpdate.Lighting" xml:space="preserve">
+    <value>Improved night lighting</value>
+  </data>
+  <data name="ContentUpdate.Lights" xml:space="preserve">
+    <value>Aircraft lights illuminate your surroundings.</value>
+  </data>
+  <data name="ContentUpdate.WhatsNew" xml:space="preserve">
+    <value>What’s new</value>
+  </data>
+  <data name="ContentUpdate.UpdatedFleet" xml:space="preserve">
+    <value>Updated aircraft across the fleet</value>
+  </data>
+  <data name="ContentUpdate.CurrentPrice" xml:space="preserve">
+    <value>Current price</value>
+  </data>
+  <data name="ContentUpdate.NewPrice" xml:space="preserve">
+    <value>New price</value>
+  </data>
+  <data name="ContentUpdate.ReviewBefore" xml:space="preserve">
+    <value>Review your price before {0}.</value>
+    <comment>{0} is the local date of the price change.</comment>
+  </data>
+  <data name="ContentUpdate.ChangeDate" xml:space="preserve">
+    <value>Your price will change on {0}.</value>
+    <comment>{0} is the local date of the price change.</comment>
+  </data>
+  <data name="ContentUpdate.EndDate" xml:space="preserve">
+    <value>If you do nothing, Pro ends on {0}.</value>
+    <comment>{0} is the local date of the price change.</comment>
+  </data>
+  <data name="ContentUpdate.Automatic" xml:space="preserve">
+    <value>Pro renews automatically at the new price.</value>
+  </data>
+  <data name="ContentUpdate.CancelWeb" xml:space="preserve">
+    <value>To cancel, use Manage billing before {0}.</value>
+    <comment>{0} is the local date of the price change.</comment>
+  </data>
+  <data name="ContentUpdate.CancelApple" xml:space="preserve">
+    <value>To cancel, use the App Store before {0}.</value>
+    <comment>{0} is the local date of the price change.</comment>
+  </data>
+  <data name="ContentUpdate.CancelPlay" xml:space="preserve">
+    <value>To cancel, use Google Play before {0}.</value>
+    <comment>{0} is the local date of the price change.</comment>
+  </data>
+  <data name="ContentUpdate.AcceptPlay" xml:space="preserve">
+    <value>To keep Pro, accept the new price from Google Play.</value>
+  </data>
+  <data name="ContentUpdate.AcceptApple" xml:space="preserve">
+    <value>To keep Pro, accept the new price from the App Store.</value>
+  </data>
+  <data name="ContentUpdate.ApplePopup" xml:space="preserve">
+    <value>A pop-up will open here in Infinite Flight.</value>
+  </data>
+  <data name="ContentUpdate.OpenSubscriptions" xml:space="preserve">
+    <value>Open the Play Store and go to Subscriptions.</value>
+  </data>
+  <data name="ContentUpdate.OpenPlay" xml:space="preserve">
+    <value>The Play Store app will open.</value>
+  </data>
+  <data name="ContentUpdate.PlayPopup" xml:space="preserve">
+    <value>You’ll see a pop-up here or the Play Store will open.</value>
+  </data>
+  <data name="ContentUpdate.Week" xml:space="preserve">
+    <value>{0} / week</value>
+    <comment>{0} is the formatted price and currency.</comment>
+  </data>
+  <data name="ContentUpdate.FourWeeks" xml:space="preserve">
+    <value>{0} / 4 weeks</value>
+    <comment>{0} is the formatted price and currency.</comment>
+  </data>
+  <data name="ContentUpdate.Month" xml:space="preserve">
+    <value>{0} / month</value>
+    <comment>{0} is the formatted price and currency.</comment>
+  </data>
+  <data name="ContentUpdate.Quarter" xml:space="preserve">
+    <value>{0} / 3 months</value>
+    <comment>{0} is the formatted price and currency.</comment>
+  </data>
+  <data name="ContentUpdate.HalfYear" xml:space="preserve">
+    <value>{0} / 6 months</value>
+    <comment>{0} is the formatted price and currency.</comment>
+  </data>
+  <data name="ContentUpdate.Year" xml:space="preserve">
+    <value>{0} / year</value>
+    <comment>{0} is the formatted price and currency.</comment>
+  </data>
 </root>

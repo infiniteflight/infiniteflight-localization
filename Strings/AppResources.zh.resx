@@ -5055,4 +5055,205 @@ Would you like to delete it?</comment>
     <value>开始免费试用</value>
     <comment>Paywall button for a free trial</comment>
   </data>
+  <data name="ContentUpdate.FreeTitle" xml:space="preserve">
+    <value>免费内容变更</value>
+  </data>
+  <data name="ContentUpdate.PriceTitle" xml:space="preserve">
+    <value>Pro 价格更新</value>
+  </data>
+  <data name="ContentUpdate.YourContent" xml:space="preserve">
+    <value>你的免费内容</value>
+  </data>
+  <data name="ContentUpdate.SignedIn" xml:space="preserve">
+    <value>已登录</value>
+  </data>
+  <data name="ContentUpdate.SignedInAs" xml:space="preserve">
+    <value>已登录为 {0}</value>
+  </data>
+  <data name="ContentUpdate.Restored" xml:space="preserve">
+    <value>已恢复原有的飞机和地区。</value>
+  </data>
+  <data name="ContentUpdate.NoMore" xml:space="preserve">
+    <value>未找到其他免费内容。</value>
+  </data>
+  <data name="ContentUpdate.Blog" xml:space="preserve">
+    <value>阅读博客文章</value>
+  </data>
+  <data name="ContentUpdate.Continue" xml:space="preserve">
+    <value>继续自由飞行</value>
+  </data>
+  <data name="ContentUpdate.Opening" xml:space="preserve">
+    <value>正在打开…</value>
+  </data>
+  <data name="ContentUpdate.ReviewPlay" xml:space="preserve">
+    <value>在 Google Play 中查看</value>
+  </data>
+  <data name="ContentUpdate.ReviewApple" xml:space="preserve">
+    <value>在 App Store 中查看</value>
+  </data>
+  <data name="ContentUpdate.ReviewPrice" xml:space="preserve">
+    <value>查看价格变更</value>
+  </data>
+  <data name="ContentUpdate.Later" xml:space="preserve">
+    <value>稍后再说</value>
+  </data>
+  <data name="ContentUpdate.ManagePlay" xml:space="preserve">
+    <value>在 Google Play 中管理或取消</value>
+  </data>
+  <data name="ContentUpdate.ManageBilling" xml:space="preserve">
+    <value>管理账单</value>
+  </data>
+  <data name="ContentUpdate.ManageApple" xml:space="preserve">
+    <value>在 App Store 中管理订阅</value>
+  </data>
+  <data name="ContentUpdate.KeepAircraft" xml:space="preserve">
+    <value>保留原有免费飞机</value>
+  </data>
+  <data name="ContentUpdate.StarterAircraft" xml:space="preserve">
+    <value>3 架免费飞机</value>
+  </data>
+  <data name="ContentUpdate.Fleet" xml:space="preserve">
+    <value>你的机队新增了 737-8 MAX。</value>
+  </data>
+  <data name="ContentUpdate.StarterList" xml:space="preserve">
+    <value>塞斯纳 172、A-10 和 737-8 MAX。</value>
+  </data>
+  <data name="ContentUpdate.Regions" xml:space="preserve">
+    <value>8 个免费地区</value>
+  </data>
+  <data name="ContentUpdate.Region" xml:space="preserve">
+    <value>1 个免费地区 · 旧金山</value>
+  </data>
+  <data name="ContentUpdate.California" xml:space="preserve">
+    <value>加州地区现从萨克拉门托延伸至蒙特雷。</value>
+  </data>
+  <data name="ContentUpdate.Route" xml:space="preserve">
+    <value>从萨克拉门托飞往蒙特雷。</value>
+  </data>
+  <data name="ContentUpdate.OtherRegions" xml:space="preserve">
+    <value>其余七个地区保持不变。</value>
+  </data>
+  <data name="ContentUpdate.NeedsPro" xml:space="preserve">
+    <value>其他地区需要 Pro。</value>
+  </data>
+  <data name="ContentUpdate.RegionName" xml:space="preserve">
+    <value>旧金山地区</value>
+  </data>
+  <data name="ContentUpdate.FreeUhd" xml:space="preserve">
+    <value>覆盖范围内免费。</value>
+  </data>
+  <data name="ContentUpdate.SelectRegions" xml:space="preserve">
+    <value>仅限部分地区。</value>
+  </data>
+  <data name="ContentUpdate.Coverage" xml:space="preserve">
+    <value>查看覆盖范围</value>
+  </data>
+  <data name="ContentUpdate.AppleSheet" xml:space="preserve">
+    <value>在此处的 App Store 弹窗中查看新价格。</value>
+  </data>
+  <data name="ContentUpdate.Clouds" xml:space="preserve">
+    <value>体积云</value>
+  </data>
+  <data name="ContentUpdate.Weather" xml:space="preserve">
+    <value>云层与实时天气同步。</value>
+  </data>
+  <data name="ContentUpdate.Buildings" xml:space="preserve">
+    <value>在部分地区可清楚分辨</value>
+  </data>
+  <data name="ContentUpdate.SelectAreas" xml:space="preserve">
+    <value>单栋建筑和道路。</value>
+  </data>
+  <data name="ContentUpdate.Aircraft" xml:space="preserve">
+    <value>飞机更新</value>
+  </data>
+  <data name="ContentUpdate.FleetDetails" xml:space="preserve">
+    <value>探索整个机队的改进。</value>
+  </data>
+  <data name="ContentUpdate.Lighting" xml:space="preserve">
+    <value>夜间照明改进</value>
+  </data>
+  <data name="ContentUpdate.Lights" xml:space="preserve">
+    <value>飞机灯光可照亮周围环境。</value>
+  </data>
+  <data name="ContentUpdate.WhatsNew" xml:space="preserve">
+    <value>新功能</value>
+  </data>
+  <data name="ContentUpdate.UpdatedFleet" xml:space="preserve">
+    <value>全机队飞机更新</value>
+  </data>
+  <data name="ContentUpdate.CurrentPrice" xml:space="preserve">
+    <value>当前价格</value>
+  </data>
+  <data name="ContentUpdate.NewPrice" xml:space="preserve">
+    <value>新价格</value>
+  </data>
+  <data name="ContentUpdate.ReviewBefore" xml:space="preserve">
+    <value>请在 {0} 前查看价格。</value>
+  </data>
+  <data name="ContentUpdate.ChangeDate" xml:space="preserve">
+    <value>价格将于 {0} 变更。</value>
+  </data>
+  <data name="ContentUpdate.EndDate" xml:space="preserve">
+    <value>如不操作，Pro 将于 {0} 到期。</value>
+  </data>
+  <data name="ContentUpdate.Automatic" xml:space="preserve">
+    <value>Pro 将按新价格自动续订。</value>
+  </data>
+  <data name="ContentUpdate.CancelWeb" xml:space="preserve">
+    <value>如需取消，请在 {0} 之前打开“管理账单”。</value>
+  </data>
+  <data name="ContentUpdate.CancelApple" xml:space="preserve">
+    <value>如需取消，请在 {0} 之前打开 App Store。</value>
+  </data>
+  <data name="ContentUpdate.CancelPlay" xml:space="preserve">
+    <value>如需取消，请在 {0} 之前打开 Google Play。</value>
+  </data>
+  <data name="ContentUpdate.AcceptPlay" xml:space="preserve">
+    <value>如需保留 Pro，请接受 Google Play 的新价格。</value>
+  </data>
+  <data name="ContentUpdate.AcceptApple" xml:space="preserve">
+    <value>如需保留 Pro，请接受 App Store 的新价格。</value>
+  </data>
+  <data name="ContentUpdate.ApplePopup" xml:space="preserve">
+    <value>弹窗将直接在 Infinite Flight 中显示。</value>
+  </data>
+  <data name="ContentUpdate.OpenSubscriptions" xml:space="preserve">
+    <value>打开 Play 商店并前往“订阅”。</value>
+  </data>
+  <data name="ContentUpdate.OpenPlay" xml:space="preserve">
+    <value>即将打开 Play 商店应用。</value>
+  </data>
+  <data name="ContentUpdate.PlayPopup" xml:space="preserve">
+    <value>此处将显示弹窗，或打开 Play 商店。</value>
+  </data>
+  <data name="ContentUpdate.Week" xml:space="preserve">
+    <value>{0} / 周</value>
+  </data>
+  <data name="ContentUpdate.FourWeeks" xml:space="preserve">
+    <value>{0} / 4 周</value>
+  </data>
+  <data name="ContentUpdate.Month" xml:space="preserve">
+    <value>{0} / 月</value>
+  </data>
+  <data name="ContentUpdate.Quarter" xml:space="preserve">
+    <value>{0} / 3 个月</value>
+  </data>
+  <data name="ContentUpdate.HalfYear" xml:space="preserve">
+    <value>{0} / 6 个月</value>
+  </data>
+  <data name="ContentUpdate.Year" xml:space="preserve">
+    <value>{0} / 年</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Title" xml:space="preserve">
+    <value>已有账号？</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Message" xml:space="preserve">
+    <value>登录即可将此次购买添加到你的账号。选择“继续”以创建新账号。</value>
+  </data>
+  <data name="PurchaseAccountPrompt.SignIn" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
+    <value>继续</value>
+  </data>
 </root>

@@ -3329,4 +3329,205 @@ Please ask to be assigned via the Scenery Editing forum first</comment>
     <value>התחל ניסיון חינם</value>
     <comment>Paywall button for a free trial</comment>
   </data>
+  <data name="ContentUpdate.FreeTitle" xml:space="preserve">
+    <value>שינויים בתוכן החינמי</value>
+  </data>
+  <data name="ContentUpdate.PriceTitle" xml:space="preserve">
+    <value>עדכון מחיר Pro</value>
+  </data>
+  <data name="ContentUpdate.YourContent" xml:space="preserve">
+    <value>התוכן החינמי שלך</value>
+  </data>
+  <data name="ContentUpdate.SignedIn" xml:space="preserve">
+    <value>התחברת</value>
+  </data>
+  <data name="ContentUpdate.SignedInAs" xml:space="preserve">
+    <value>התחברת בתור {0}</value>
+  </data>
+  <data name="ContentUpdate.Restored" xml:space="preserve">
+    <value>המטוסים והאזורים הקודמים שלך שוחזרו.</value>
+  </data>
+  <data name="ContentUpdate.NoMore" xml:space="preserve">
+    <value>לא נמצא תוכן חינמי נוסף.</value>
+  </data>
+  <data name="ContentUpdate.Blog" xml:space="preserve">
+    <value>לקריאת הפוסט</value>
+  </data>
+  <data name="ContentUpdate.Continue" xml:space="preserve">
+    <value>המשך לטיסה חופשית</value>
+  </data>
+  <data name="ContentUpdate.Opening" xml:space="preserve">
+    <value>בפתיחה…</value>
+  </data>
+  <data name="ContentUpdate.ReviewPlay" xml:space="preserve">
+    <value>בדיקה ב-Google Play</value>
+  </data>
+  <data name="ContentUpdate.ReviewApple" xml:space="preserve">
+    <value>בדיקה ב-App Store</value>
+  </data>
+  <data name="ContentUpdate.ReviewPrice" xml:space="preserve">
+    <value>בדיקת המחיר החדש</value>
+  </data>
+  <data name="ContentUpdate.Later" xml:space="preserve">
+    <value>אולי אחר כך</value>
+  </data>
+  <data name="ContentUpdate.ManagePlay" xml:space="preserve">
+    <value>ניהול או ביטול ב-Google Play</value>
+  </data>
+  <data name="ContentUpdate.ManageBilling" xml:space="preserve">
+    <value>ניהול החיוב</value>
+  </data>
+  <data name="ContentUpdate.ManageApple" xml:space="preserve">
+    <value>ניהול המינוי ב-App Store</value>
+  </data>
+  <data name="ContentUpdate.KeepAircraft" xml:space="preserve">
+    <value>המטוסים החינמיים שלך נשארים</value>
+  </data>
+  <data name="ContentUpdate.StarterAircraft" xml:space="preserve">
+    <value>3 מטוסים בחינם</value>
+  </data>
+  <data name="ContentUpdate.Fleet" xml:space="preserve">
+    <value>לצי שלך נוסף כעת 737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.StarterList" xml:space="preserve">
+    <value>ססנה 172, A-10 ו-737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.Regions" xml:space="preserve">
+    <value>8 אזורים בחינם</value>
+  </data>
+  <data name="ContentUpdate.Region" xml:space="preserve">
+    <value>אזור אחד בחינם · סן פרנסיסקו</value>
+  </data>
+  <data name="ContentUpdate.California" xml:space="preserve">
+    <value>קליפורניה משתרעת כעת מסקרמנטו עד מונטריי.</value>
+  </data>
+  <data name="ContentUpdate.Route" xml:space="preserve">
+    <value>אפשר לטוס מסקרמנטו עד מונטריי.</value>
+  </data>
+  <data name="ContentUpdate.OtherRegions" xml:space="preserve">
+    <value>שבעת האזורים האחרים נשארים ללא שינוי.</value>
+  </data>
+  <data name="ContentUpdate.NeedsPro" xml:space="preserve">
+    <value>לשאר האזורים נדרש Pro.</value>
+  </data>
+  <data name="ContentUpdate.RegionName" xml:space="preserve">
+    <value>אזור סן פרנסיסקו</value>
+  </data>
+  <data name="ContentUpdate.FreeUhd" xml:space="preserve">
+    <value>בחינם באזורי הכיסוי.</value>
+  </data>
+  <data name="ContentUpdate.SelectRegions" xml:space="preserve">
+    <value>באזורים נבחרים.</value>
+  </data>
+  <data name="ContentUpdate.Coverage" xml:space="preserve">
+    <value>מפת כיסוי</value>
+  </data>
+  <data name="ContentUpdate.AppleSheet" xml:space="preserve">
+    <value>אפשר לבדוק את המחיר החדש כאן בחלון של App Store.</value>
+  </data>
+  <data name="ContentUpdate.Clouds" xml:space="preserve">
+    <value>עננים תלת־ממדיים</value>
+  </data>
+  <data name="ContentUpdate.Weather" xml:space="preserve">
+    <value>העננים מתעדכנים לפי מזג האוויר בזמן אמת.</value>
+  </data>
+  <data name="ContentUpdate.Buildings" xml:space="preserve">
+    <value>אפשר להבחין בבניינים ובכבישים</value>
+  </data>
+  <data name="ContentUpdate.SelectAreas" xml:space="preserve">
+    <value>באזורים נבחרים.</value>
+  </data>
+  <data name="ContentUpdate.Aircraft" xml:space="preserve">
+    <value>מטוסים מעודכנים</value>
+  </data>
+  <data name="ContentUpdate.FleetDetails" xml:space="preserve">
+    <value>גלו את השיפורים בכל הצי.</value>
+  </data>
+  <data name="ContentUpdate.Lighting" xml:space="preserve">
+    <value>תאורת לילה משופרת</value>
+  </data>
+  <data name="ContentUpdate.Lights" xml:space="preserve">
+    <value>אורות המטוסים מאירים את הסביבה.</value>
+  </data>
+  <data name="ContentUpdate.WhatsNew" xml:space="preserve">
+    <value>מה חדש</value>
+  </data>
+  <data name="ContentUpdate.UpdatedFleet" xml:space="preserve">
+    <value>עדכונים בכל צי המטוסים</value>
+  </data>
+  <data name="ContentUpdate.CurrentPrice" xml:space="preserve">
+    <value>מחיר נוכחי</value>
+  </data>
+  <data name="ContentUpdate.NewPrice" xml:space="preserve">
+    <value>מחיר חדש</value>
+  </data>
+  <data name="ContentUpdate.ReviewBefore" xml:space="preserve">
+    <value>יש לבדוק את המחיר לפני {0}.</value>
+  </data>
+  <data name="ContentUpdate.ChangeDate" xml:space="preserve">
+    <value>המחיר ישתנה בתאריך {0}.</value>
+  </data>
+  <data name="ContentUpdate.EndDate" xml:space="preserve">
+    <value>ללא אישור, המינוי ל-Pro יסתיים בתאריך {0}.</value>
+  </data>
+  <data name="ContentUpdate.Automatic" xml:space="preserve">
+    <value>המינוי ל-Pro יתחדש אוטומטית במחיר החדש.</value>
+  </data>
+  <data name="ContentUpdate.CancelWeb" xml:space="preserve">
+    <value>לביטול יש לעבור לניהול החיוב לפני {0}.</value>
+  </data>
+  <data name="ContentUpdate.CancelApple" xml:space="preserve">
+    <value>אפשר לבטל ב-App Store לפני {0}.</value>
+  </data>
+  <data name="ContentUpdate.CancelPlay" xml:space="preserve">
+    <value>אפשר לבטל ב-Google Play לפני {0}.</value>
+  </data>
+  <data name="ContentUpdate.AcceptPlay" xml:space="preserve">
+    <value>כדי להמשיך עם Pro יש לאשר את המחיר של Google Play.</value>
+  </data>
+  <data name="ContentUpdate.AcceptApple" xml:space="preserve">
+    <value>כדי להמשיך עם Pro יש לאשר את המחיר של App Store.</value>
+  </data>
+  <data name="ContentUpdate.ApplePopup" xml:space="preserve">
+    <value>חלון ייפתח כאן בתוך Infinite Flight.</value>
+  </data>
+  <data name="ContentUpdate.OpenSubscriptions" xml:space="preserve">
+    <value>יש לפתוח את Google Play ולעבור למינויים.</value>
+  </data>
+  <data name="ContentUpdate.OpenPlay" xml:space="preserve">
+    <value>אפליקציית Google Play תיפתח.</value>
+  </data>
+  <data name="ContentUpdate.PlayPopup" xml:space="preserve">
+    <value>ייפתח חלון כאן או שתיפתח אפליקציית Google Play.</value>
+  </data>
+  <data name="ContentUpdate.Week" xml:space="preserve">
+    <value>{0} לשבוע</value>
+  </data>
+  <data name="ContentUpdate.FourWeeks" xml:space="preserve">
+    <value>{0} ל-4 שבועות</value>
+  </data>
+  <data name="ContentUpdate.Month" xml:space="preserve">
+    <value>{0} לחודש</value>
+  </data>
+  <data name="ContentUpdate.Quarter" xml:space="preserve">
+    <value>{0} ל-3 חודשים</value>
+  </data>
+  <data name="ContentUpdate.HalfYear" xml:space="preserve">
+    <value>{0} ל-6 חודשים</value>
+  </data>
+  <data name="ContentUpdate.Year" xml:space="preserve">
+    <value>{0} לשנה</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Title" xml:space="preserve">
+    <value>כבר יש לך חשבון?</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Message" xml:space="preserve">
+    <value>יש להתחבר כדי להוסיף את הרכישה לחשבון שלך. ליצירת חשבון חדש יש לבחור באפשרות להמשיך.</value>
+  </data>
+  <data name="PurchaseAccountPrompt.SignIn" xml:space="preserve">
+    <value>התחבר</value>
+  </data>
+  <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
+    <value>לְהַמשִׁיך</value>
+  </data>
 </root>
