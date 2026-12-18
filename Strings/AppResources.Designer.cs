@@ -11820,7 +11820,7 @@ namespace Fds.Framework.EmbeddedResources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Do you already have an account?.
+        ///   Looks up a localized string similar to Already have an account?.
         /// </summary>
         internal static string PurchaseAccountPrompt_Title {
             get {
@@ -11829,7 +11829,7 @@ namespace Fds.Framework.EmbeddedResources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Sign in with your Infinite Flight Community account. We add this purchase to that account. Or create a new account with no flights..
+        ///   Looks up a localized string similar to Sign in to add this purchase to your account. Select Continue to create a new one..
         /// </summary>
         internal static string PurchaseAccountPrompt_Message {
             get {
@@ -11838,7 +11838,7 @@ namespace Fds.Framework.EmbeddedResources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Sign in with Community.
+        ///   Looks up a localized string similar to Sign in.
         /// </summary>
         internal static string PurchaseAccountPrompt_SignIn {
             get {
@@ -11847,7 +11847,7 @@ namespace Fds.Framework.EmbeddedResources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Create a new account.
+        ///   Looks up a localized string similar to Continue.
         /// </summary>
         internal static string PurchaseAccountPrompt_StartNew {
             get {
