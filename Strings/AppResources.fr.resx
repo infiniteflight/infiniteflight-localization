@@ -4403,4 +4403,205 @@ Appuyez sur Annuler pour désactiver.</value>
     <value>Commencer l'essai gratuit</value>
     <comment>Paywall button for a free trial</comment>
   </data>
+  <data name="ContentUpdate.FreeTitle" xml:space="preserve">
+    <value>Contenu gratuit modifié</value>
+  </data>
+  <data name="ContentUpdate.PriceTitle" xml:space="preserve">
+    <value>Nouveau tarif Pro</value>
+  </data>
+  <data name="ContentUpdate.YourContent" xml:space="preserve">
+    <value>Votre contenu gratuit</value>
+  </data>
+  <data name="ContentUpdate.SignedIn" xml:space="preserve">
+    <value>Connexion réussie</value>
+  </data>
+  <data name="ContentUpdate.SignedInAs" xml:space="preserve">
+    <value>Connecté en tant que {0}</value>
+  </data>
+  <data name="ContentUpdate.Restored" xml:space="preserve">
+    <value>Vos anciens appareils et régions sont restaurés.</value>
+  </data>
+  <data name="ContentUpdate.NoMore" xml:space="preserve">
+    <value>Aucun autre contenu gratuit trouvé.</value>
+  </data>
+  <data name="ContentUpdate.Blog" xml:space="preserve">
+    <value>Lire l’article</value>
+  </data>
+  <data name="ContentUpdate.Continue" xml:space="preserve">
+    <value>Passer au vol libre</value>
+  </data>
+  <data name="ContentUpdate.Opening" xml:space="preserve">
+    <value>Ouverture…</value>
+  </data>
+  <data name="ContentUpdate.ReviewPlay" xml:space="preserve">
+    <value>Voir dans Google Play</value>
+  </data>
+  <data name="ContentUpdate.ReviewApple" xml:space="preserve">
+    <value>Voir dans l’App Store</value>
+  </data>
+  <data name="ContentUpdate.ReviewPrice" xml:space="preserve">
+    <value>Vérifier le nouveau tarif</value>
+  </data>
+  <data name="ContentUpdate.Later" xml:space="preserve">
+    <value>Plus tard</value>
+  </data>
+  <data name="ContentUpdate.ManagePlay" xml:space="preserve">
+    <value>Gérer ou résilier dans Google Play</value>
+  </data>
+  <data name="ContentUpdate.ManageBilling" xml:space="preserve">
+    <value>Gérer la facturation</value>
+  </data>
+  <data name="ContentUpdate.ManageApple" xml:space="preserve">
+    <value>Gérer l’abonnement dans l’App Store</value>
+  </data>
+  <data name="ContentUpdate.KeepAircraft" xml:space="preserve">
+    <value>Vous gardez vos appareils gratuits</value>
+  </data>
+  <data name="ContentUpdate.StarterAircraft" xml:space="preserve">
+    <value>3 appareils gratuits</value>
+  </data>
+  <data name="ContentUpdate.Fleet" xml:space="preserve">
+    <value>Le 737-8 MAX rejoint votre flotte.</value>
+  </data>
+  <data name="ContentUpdate.StarterList" xml:space="preserve">
+    <value>Cessna 172, A-10 et 737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.Regions" xml:space="preserve">
+    <value>8 régions gratuites</value>
+  </data>
+  <data name="ContentUpdate.Region" xml:space="preserve">
+    <value>1 région gratuite · San Francisco</value>
+  </data>
+  <data name="ContentUpdate.California" xml:space="preserve">
+    <value>La Californie va de Sacramento à Monterey.</value>
+  </data>
+  <data name="ContentUpdate.Route" xml:space="preserve">
+    <value>Volez de Sacramento à Monterey.</value>
+  </data>
+  <data name="ContentUpdate.OtherRegions" xml:space="preserve">
+    <value>Les sept autres régions restent inchangées.</value>
+  </data>
+  <data name="ContentUpdate.NeedsPro" xml:space="preserve">
+    <value>Les autres régions nécessitent Pro.</value>
+  </data>
+  <data name="ContentUpdate.RegionName" xml:space="preserve">
+    <value>Région de San Francisco</value>
+  </data>
+  <data name="ContentUpdate.FreeUhd" xml:space="preserve">
+    <value>Gratuit selon la couverture.</value>
+  </data>
+  <data name="ContentUpdate.SelectRegions" xml:space="preserve">
+    <value>Dans certaines régions.</value>
+  </data>
+  <data name="ContentUpdate.Coverage" xml:space="preserve">
+    <value>Voir la couverture</value>
+  </data>
+  <data name="ContentUpdate.AppleSheet" xml:space="preserve">
+    <value>Vérifiez le prix ici dans la fenêtre de l’App Store.</value>
+  </data>
+  <data name="ContentUpdate.Clouds" xml:space="preserve">
+    <value>Nuages volumétriques</value>
+  </data>
+  <data name="ContentUpdate.Weather" xml:space="preserve">
+    <value>Les nuages suivent la météo en direct.</value>
+  </data>
+  <data name="ContentUpdate.Buildings" xml:space="preserve">
+    <value>Distinguez les bâtiments et les routes</value>
+  </data>
+  <data name="ContentUpdate.SelectAreas" xml:space="preserve">
+    <value>dans certaines régions.</value>
+  </data>
+  <data name="ContentUpdate.Aircraft" xml:space="preserve">
+    <value>Appareils mis à jour</value>
+  </data>
+  <data name="ContentUpdate.FleetDetails" xml:space="preserve">
+    <value>Découvrez les améliorations de la flotte.</value>
+  </data>
+  <data name="ContentUpdate.Lighting" xml:space="preserve">
+    <value>Éclairage de nuit amélioré</value>
+  </data>
+  <data name="ContentUpdate.Lights" xml:space="preserve">
+    <value>Les feux des appareils éclairent les alentours.</value>
+  </data>
+  <data name="ContentUpdate.WhatsNew" xml:space="preserve">
+    <value>Nouveautés</value>
+  </data>
+  <data name="ContentUpdate.UpdatedFleet" xml:space="preserve">
+    <value>Améliorations sur toute la flotte</value>
+  </data>
+  <data name="ContentUpdate.CurrentPrice" xml:space="preserve">
+    <value>Tarif actuel</value>
+  </data>
+  <data name="ContentUpdate.NewPrice" xml:space="preserve">
+    <value>Nouveau tarif</value>
+  </data>
+  <data name="ContentUpdate.ReviewBefore" xml:space="preserve">
+    <value>Vérifiez le tarif avant le {0}.</value>
+  </data>
+  <data name="ContentUpdate.ChangeDate" xml:space="preserve">
+    <value>Le tarif changera le {0}.</value>
+  </data>
+  <data name="ContentUpdate.EndDate" xml:space="preserve">
+    <value>Sans action, Pro prendra fin le {0}.</value>
+  </data>
+  <data name="ContentUpdate.Automatic" xml:space="preserve">
+    <value>Pro se renouvelle automatiquement au nouveau tarif.</value>
+  </data>
+  <data name="ContentUpdate.CancelWeb" xml:space="preserve">
+    <value>Résiliez via la facturation avant le {0}.</value>
+  </data>
+  <data name="ContentUpdate.CancelApple" xml:space="preserve">
+    <value>Résiliez dans l’App Store avant le {0}.</value>
+  </data>
+  <data name="ContentUpdate.CancelPlay" xml:space="preserve">
+    <value>Résiliez dans Google Play avant le {0}.</value>
+  </data>
+  <data name="ContentUpdate.AcceptPlay" xml:space="preserve">
+    <value>Pour garder Pro, acceptez le tarif de Google Play.</value>
+  </data>
+  <data name="ContentUpdate.AcceptApple" xml:space="preserve">
+    <value>Pour garder Pro, acceptez le tarif de l’App Store.</value>
+  </data>
+  <data name="ContentUpdate.ApplePopup" xml:space="preserve">
+    <value>Une fenêtre s’ouvrira ici dans Infinite Flight.</value>
+  </data>
+  <data name="ContentUpdate.OpenSubscriptions" xml:space="preserve">
+    <value>Ouvrez le Play Store, puis Abonnements.</value>
+  </data>
+  <data name="ContentUpdate.OpenPlay" xml:space="preserve">
+    <value>L’application Play Store s’ouvrira.</value>
+  </data>
+  <data name="ContentUpdate.PlayPopup" xml:space="preserve">
+    <value>Une fenêtre ou le Play Store s’ouvrira.</value>
+  </data>
+  <data name="ContentUpdate.Week" xml:space="preserve">
+    <value>{0} / semaine</value>
+  </data>
+  <data name="ContentUpdate.FourWeeks" xml:space="preserve">
+    <value>{0} / 4 semaines</value>
+  </data>
+  <data name="ContentUpdate.Month" xml:space="preserve">
+    <value>{0} / mois</value>
+  </data>
+  <data name="ContentUpdate.Quarter" xml:space="preserve">
+    <value>{0} / 3 mois</value>
+  </data>
+  <data name="ContentUpdate.HalfYear" xml:space="preserve">
+    <value>{0} / 6 mois</value>
+  </data>
+  <data name="ContentUpdate.Year" xml:space="preserve">
+    <value>{0} / an</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Title" xml:space="preserve">
+    <value>Vous avez déjà un compte ?</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Message" xml:space="preserve">
+    <value>Connectez-vous pour ajouter cet achat à votre compte. Sélectionnez Continuer pour en créer un.</value>
+  </data>
+  <data name="PurchaseAccountPrompt.SignIn" xml:space="preserve">
+    <value>Se connecter</value>
+  </data>
+  <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
+    <value>Continuer</value>
+  </data>
 </root>

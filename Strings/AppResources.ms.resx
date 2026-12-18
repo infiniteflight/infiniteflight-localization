@@ -3637,4 +3637,205 @@ Batalkan pada bila-bila masa di Pusat Langganan Google Play.</value>
     <value>Mula percubaan percuma</value>
     <comment>Paywall button for a free trial</comment>
   </data>
+  <data name="ContentUpdate.FreeTitle" xml:space="preserve">
+    <value>Perubahan kandungan percuma</value>
+  </data>
+  <data name="ContentUpdate.PriceTitle" xml:space="preserve">
+    <value>Harga baharu Pro</value>
+  </data>
+  <data name="ContentUpdate.YourContent" xml:space="preserve">
+    <value>Kandungan percuma anda</value>
+  </data>
+  <data name="ContentUpdate.SignedIn" xml:space="preserve">
+    <value>Sudah log masuk</value>
+  </data>
+  <data name="ContentUpdate.SignedInAs" xml:space="preserve">
+    <value>Log masuk sebagai {0}</value>
+  </data>
+  <data name="ContentUpdate.Restored" xml:space="preserve">
+    <value>Pesawat dan wilayah lama anda dipulihkan.</value>
+  </data>
+  <data name="ContentUpdate.NoMore" xml:space="preserve">
+    <value>Tiada kandungan percuma tambahan ditemui.</value>
+  </data>
+  <data name="ContentUpdate.Blog" xml:space="preserve">
+    <value>Baca blog</value>
+  </data>
+  <data name="ContentUpdate.Continue" xml:space="preserve">
+    <value>Ke Penerbangan Bebas</value>
+  </data>
+  <data name="ContentUpdate.Opening" xml:space="preserve">
+    <value>Membuka…</value>
+  </data>
+  <data name="ContentUpdate.ReviewPlay" xml:space="preserve">
+    <value>Semak di Google Play</value>
+  </data>
+  <data name="ContentUpdate.ReviewApple" xml:space="preserve">
+    <value>Semak di App Store</value>
+  </data>
+  <data name="ContentUpdate.ReviewPrice" xml:space="preserve">
+    <value>Semak harga baharu</value>
+  </data>
+  <data name="ContentUpdate.Later" xml:space="preserve">
+    <value>Mungkin nanti</value>
+  </data>
+  <data name="ContentUpdate.ManagePlay" xml:space="preserve">
+    <value>Urus atau batalkan di Google Play</value>
+  </data>
+  <data name="ContentUpdate.ManageBilling" xml:space="preserve">
+    <value>Urus bil</value>
+  </data>
+  <data name="ContentUpdate.ManageApple" xml:space="preserve">
+    <value>Urus langganan di App Store</value>
+  </data>
+  <data name="ContentUpdate.KeepAircraft" xml:space="preserve">
+    <value>Pesawat percuma anda kekal</value>
+  </data>
+  <data name="ContentUpdate.StarterAircraft" xml:space="preserve">
+    <value>3 pesawat percuma</value>
+  </data>
+  <data name="ContentUpdate.Fleet" xml:space="preserve">
+    <value>Armada anda kini termasuk 737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.StarterList" xml:space="preserve">
+    <value>Cessna 172, A-10 dan 737-8 MAX.</value>
+  </data>
+  <data name="ContentUpdate.Regions" xml:space="preserve">
+    <value>8 wilayah percuma</value>
+  </data>
+  <data name="ContentUpdate.Region" xml:space="preserve">
+    <value>1 wilayah percuma · San Francisco</value>
+  </data>
+  <data name="ContentUpdate.California" xml:space="preserve">
+    <value>California kini dari Sacramento ke Monterey.</value>
+  </data>
+  <data name="ContentUpdate.Route" xml:space="preserve">
+    <value>Terbang dari Sacramento ke Monterey.</value>
+  </data>
+  <data name="ContentUpdate.OtherRegions" xml:space="preserve">
+    <value>Tujuh wilayah lain kekal sama.</value>
+  </data>
+  <data name="ContentUpdate.NeedsPro" xml:space="preserve">
+    <value>Wilayah lain memerlukan Pro.</value>
+  </data>
+  <data name="ContentUpdate.RegionName" xml:space="preserve">
+    <value>Wilayah San Francisco</value>
+  </data>
+  <data name="ContentUpdate.FreeUhd" xml:space="preserve">
+    <value>Percuma jika tersedia.</value>
+  </data>
+  <data name="ContentUpdate.SelectRegions" xml:space="preserve">
+    <value>Di wilayah terpilih.</value>
+  </data>
+  <data name="ContentUpdate.Coverage" xml:space="preserve">
+    <value>Lihat liputan</value>
+  </data>
+  <data name="ContentUpdate.AppleSheet" xml:space="preserve">
+    <value>Semak harga baharu dalam tetingkap App Store di sini.</value>
+  </data>
+  <data name="ContentUpdate.Clouds" xml:space="preserve">
+    <value>Awan volumetrik</value>
+  </data>
+  <data name="ContentUpdate.Weather" xml:space="preserve">
+    <value>Awan mengikut cuaca semasa.</value>
+  </data>
+  <data name="ContentUpdate.Buildings" xml:space="preserve">
+    <value>Lihat setiap bangunan dan jalan</value>
+  </data>
+  <data name="ContentUpdate.SelectAreas" xml:space="preserve">
+    <value>di wilayah terpilih.</value>
+  </data>
+  <data name="ContentUpdate.Aircraft" xml:space="preserve">
+    <value>Pesawat dikemas kini</value>
+  </data>
+  <data name="ContentUpdate.FleetDetails" xml:space="preserve">
+    <value>Terokai penambahbaikan seluruh armada.</value>
+  </data>
+  <data name="ContentUpdate.Lighting" xml:space="preserve">
+    <value>Pencahayaan malam lebih baik</value>
+  </data>
+  <data name="ContentUpdate.Lights" xml:space="preserve">
+    <value>Lampu pesawat menerangi kawasan sekitar.</value>
+  </data>
+  <data name="ContentUpdate.WhatsNew" xml:space="preserve">
+    <value>Yang baharu</value>
+  </data>
+  <data name="ContentUpdate.UpdatedFleet" xml:space="preserve">
+    <value>Kemas kini seluruh armada</value>
+  </data>
+  <data name="ContentUpdate.CurrentPrice" xml:space="preserve">
+    <value>Harga semasa</value>
+  </data>
+  <data name="ContentUpdate.NewPrice" xml:space="preserve">
+    <value>Harga baharu</value>
+  </data>
+  <data name="ContentUpdate.ReviewBefore" xml:space="preserve">
+    <value>Semak harga sebelum {0}.</value>
+  </data>
+  <data name="ContentUpdate.ChangeDate" xml:space="preserve">
+    <value>Harga berubah pada {0}.</value>
+  </data>
+  <data name="ContentUpdate.EndDate" xml:space="preserve">
+    <value>Tanpa tindakan, Pro tamat pada {0}.</value>
+  </data>
+  <data name="ContentUpdate.Automatic" xml:space="preserve">
+    <value>Pro diperbaharui secara automatik pada harga baharu.</value>
+  </data>
+  <data name="ContentUpdate.CancelWeb" xml:space="preserve">
+    <value>Batalkan melalui Urus bil sebelum {0}.</value>
+  </data>
+  <data name="ContentUpdate.CancelApple" xml:space="preserve">
+    <value>Batalkan di App Store sebelum {0}.</value>
+  </data>
+  <data name="ContentUpdate.CancelPlay" xml:space="preserve">
+    <value>Batalkan di Google Play sebelum {0}.</value>
+  </data>
+  <data name="ContentUpdate.AcceptPlay" xml:space="preserve">
+    <value>Untuk terus guna Pro, terima harga baharu Google Play.</value>
+  </data>
+  <data name="ContentUpdate.AcceptApple" xml:space="preserve">
+    <value>Untuk terus guna Pro, terima harga baharu App Store.</value>
+  </data>
+  <data name="ContentUpdate.ApplePopup" xml:space="preserve">
+    <value>Tetingkap akan muncul di Infinite Flight.</value>
+  </data>
+  <data name="ContentUpdate.OpenSubscriptions" xml:space="preserve">
+    <value>Buka Play Store dan pilih Langganan.</value>
+  </data>
+  <data name="ContentUpdate.OpenPlay" xml:space="preserve">
+    <value>Aplikasi Play Store akan dibuka.</value>
+  </data>
+  <data name="ContentUpdate.PlayPopup" xml:space="preserve">
+    <value>Tetingkap akan muncul atau Play Store akan dibuka.</value>
+  </data>
+  <data name="ContentUpdate.Week" xml:space="preserve">
+    <value>{0} / minggu</value>
+  </data>
+  <data name="ContentUpdate.FourWeeks" xml:space="preserve">
+    <value>{0} / 4 minggu</value>
+  </data>
+  <data name="ContentUpdate.Month" xml:space="preserve">
+    <value>{0} / bulan</value>
+  </data>
+  <data name="ContentUpdate.Quarter" xml:space="preserve">
+    <value>{0} / 3 bulan</value>
+  </data>
+  <data name="ContentUpdate.HalfYear" xml:space="preserve">
+    <value>{0} / 6 bulan</value>
+  </data>
+  <data name="ContentUpdate.Year" xml:space="preserve">
+    <value>{0} / tahun</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Title" xml:space="preserve">
+    <value>Sudah ada akaun?</value>
+  </data>
+  <data name="PurchaseAccountPrompt.Message" xml:space="preserve">
+    <value>Log masuk untuk menambah pembelian ini ke akaun anda. Pilih Teruskan untuk mencipta akaun baharu.</value>
+  </data>
+  <data name="PurchaseAccountPrompt.SignIn" xml:space="preserve">
+    <value>Log masuk</value>
+  </data>
+  <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
+    <value>Teruskan</value>
+  </data>
 </root>

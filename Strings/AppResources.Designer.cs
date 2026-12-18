@@ -12272,5 +12272,572 @@ namespace Fds.Framework.EmbeddedResources {
                 return ResourceManager.GetString("LocalNetworkAccess.OpenSettings", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Changes to free content.
+        /// </summary>
+        internal static string ContentUpdate_FreeTitle {
+            get {
+                return ResourceManager.GetString("ContentUpdate.FreeTitle", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Pro price update.
+        /// </summary>
+        internal static string ContentUpdate_PriceTitle {
+            get {
+                return ResourceManager.GetString("ContentUpdate.PriceTitle", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Your free content.
+        /// </summary>
+        internal static string ContentUpdate_YourContent {
+            get {
+                return ResourceManager.GetString("ContentUpdate.YourContent", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Signed in.
+        /// </summary>
+        internal static string ContentUpdate_SignedIn {
+            get {
+                return ResourceManager.GetString("ContentUpdate.SignedIn", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Signed in as {0}.
+        /// </summary>
+        internal static string ContentUpdate_SignedInAs {
+            get {
+                return ResourceManager.GetString("ContentUpdate.SignedInAs", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Your previous aircraft and regions are restored..
+        /// </summary>
+        internal static string ContentUpdate_Restored {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Restored", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to No additional free content was found..
+        /// </summary>
+        internal static string ContentUpdate_NoMore {
+            get {
+                return ResourceManager.GetString("ContentUpdate.NoMore", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Read the blog post.
+        /// </summary>
+        internal static string ContentUpdate_Blog {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Blog", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Continue to Free Flight.
+        /// </summary>
+        internal static string ContentUpdate_Continue {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Continue", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Opening….
+        /// </summary>
+        internal static string ContentUpdate_Opening {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Opening", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Review in Google Play.
+        /// </summary>
+        internal static string ContentUpdate_ReviewPlay {
+            get {
+                return ResourceManager.GetString("ContentUpdate.ReviewPlay", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Review in the App Store.
+        /// </summary>
+        internal static string ContentUpdate_ReviewApple {
+            get {
+                return ResourceManager.GetString("ContentUpdate.ReviewApple", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Review price change.
+        /// </summary>
+        internal static string ContentUpdate_ReviewPrice {
+            get {
+                return ResourceManager.GetString("ContentUpdate.ReviewPrice", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Maybe later.
+        /// </summary>
+        internal static string ContentUpdate_Later {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Later", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Manage or cancel in Google Play.
+        /// </summary>
+        internal static string ContentUpdate_ManagePlay {
+            get {
+                return ResourceManager.GetString("ContentUpdate.ManagePlay", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Manage billing.
+        /// </summary>
+        internal static string ContentUpdate_ManageBilling {
+            get {
+                return ResourceManager.GetString("ContentUpdate.ManageBilling", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Manage subscription in the App Store.
+        /// </summary>
+        internal static string ContentUpdate_ManageApple {
+            get {
+                return ResourceManager.GetString("ContentUpdate.ManageApple", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to You keep your free aircraft.
+        /// </summary>
+        internal static string ContentUpdate_KeepAircraft {
+            get {
+                return ResourceManager.GetString("ContentUpdate.KeepAircraft", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to 3 free aircraft.
+        /// </summary>
+        internal static string ContentUpdate_StarterAircraft {
+            get {
+                return ResourceManager.GetString("ContentUpdate.StarterAircraft", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Your fleet now includes the 737-8 MAX..
+        /// </summary>
+        internal static string ContentUpdate_Fleet {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Fleet", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Cessna 172, A-10 and 737-8 MAX..
+        /// </summary>
+        internal static string ContentUpdate_StarterList {
+            get {
+                return ResourceManager.GetString("ContentUpdate.StarterList", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to 8 free regions.
+        /// </summary>
+        internal static string ContentUpdate_Regions {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Regions", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to 1 free region · San Francisco.
+        /// </summary>
+        internal static string ContentUpdate_Region {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Region", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to California now runs from Sacramento to Monterey..
+        /// </summary>
+        internal static string ContentUpdate_California {
+            get {
+                return ResourceManager.GetString("ContentUpdate.California", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Fly from Sacramento to Monterey..
+        /// </summary>
+        internal static string ContentUpdate_Route {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Route", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Your seven other regions stay the same..
+        /// </summary>
+        internal static string ContentUpdate_OtherRegions {
+            get {
+                return ResourceManager.GetString("ContentUpdate.OtherRegions", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Other regions require Pro..
+        /// </summary>
+        internal static string ContentUpdate_NeedsPro {
+            get {
+                return ResourceManager.GetString("ContentUpdate.NeedsPro", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to San Francisco region.
+        /// </summary>
+        internal static string ContentUpdate_RegionName {
+            get {
+                return ResourceManager.GetString("ContentUpdate.RegionName", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Free where available..
+        /// </summary>
+        internal static string ContentUpdate_FreeUhd {
+            get {
+                return ResourceManager.GetString("ContentUpdate.FreeUhd", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to In select regions..
+        /// </summary>
+        internal static string ContentUpdate_SelectRegions {
+            get {
+                return ResourceManager.GetString("ContentUpdate.SelectRegions", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to View coverage.
+        /// </summary>
+        internal static string ContentUpdate_Coverage {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Coverage", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Review the new price in an App Store pop-up here..
+        /// </summary>
+        internal static string ContentUpdate_AppleSheet {
+            get {
+                return ResourceManager.GetString("ContentUpdate.AppleSheet", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Volumetric clouds.
+        /// </summary>
+        internal static string ContentUpdate_Clouds {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Clouds", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Clouds sync with live weather..
+        /// </summary>
+        internal static string ContentUpdate_Weather {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Weather", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to See individual buildings and roads.
+        /// </summary>
+        internal static string ContentUpdate_Buildings {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Buildings", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to in select regions..
+        /// </summary>
+        internal static string ContentUpdate_SelectAreas {
+            get {
+                return ResourceManager.GetString("ContentUpdate.SelectAreas", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Updated aircraft.
+        /// </summary>
+        internal static string ContentUpdate_Aircraft {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Aircraft", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Explore improvements across the fleet..
+        /// </summary>
+        internal static string ContentUpdate_FleetDetails {
+            get {
+                return ResourceManager.GetString("ContentUpdate.FleetDetails", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Improved night lighting.
+        /// </summary>
+        internal static string ContentUpdate_Lighting {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Lighting", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Aircraft lights illuminate your surroundings..
+        /// </summary>
+        internal static string ContentUpdate_Lights {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Lights", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to What’s new.
+        /// </summary>
+        internal static string ContentUpdate_WhatsNew {
+            get {
+                return ResourceManager.GetString("ContentUpdate.WhatsNew", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Updated aircraft across the fleet.
+        /// </summary>
+        internal static string ContentUpdate_UpdatedFleet {
+            get {
+                return ResourceManager.GetString("ContentUpdate.UpdatedFleet", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Current price.
+        /// </summary>
+        internal static string ContentUpdate_CurrentPrice {
+            get {
+                return ResourceManager.GetString("ContentUpdate.CurrentPrice", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to New price.
+        /// </summary>
+        internal static string ContentUpdate_NewPrice {
+            get {
+                return ResourceManager.GetString("ContentUpdate.NewPrice", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Review your price before {0}..
+        /// </summary>
+        internal static string ContentUpdate_ReviewBefore {
+            get {
+                return ResourceManager.GetString("ContentUpdate.ReviewBefore", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Your price will change on {0}..
+        /// </summary>
+        internal static string ContentUpdate_ChangeDate {
+            get {
+                return ResourceManager.GetString("ContentUpdate.ChangeDate", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to If you do nothing, Pro ends on {0}..
+        /// </summary>
+        internal static string ContentUpdate_EndDate {
+            get {
+                return ResourceManager.GetString("ContentUpdate.EndDate", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Pro renews automatically at the new price..
+        /// </summary>
+        internal static string ContentUpdate_Automatic {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Automatic", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to To cancel, use Manage billing before {0}..
+        /// </summary>
+        internal static string ContentUpdate_CancelWeb {
+            get {
+                return ResourceManager.GetString("ContentUpdate.CancelWeb", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to To cancel, use the App Store before {0}..
+        /// </summary>
+        internal static string ContentUpdate_CancelApple {
+            get {
+                return ResourceManager.GetString("ContentUpdate.CancelApple", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to To cancel, use Google Play before {0}..
+        /// </summary>
+        internal static string ContentUpdate_CancelPlay {
+            get {
+                return ResourceManager.GetString("ContentUpdate.CancelPlay", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to To keep Pro, accept the new price from Google Play..
+        /// </summary>
+        internal static string ContentUpdate_AcceptPlay {
+            get {
+                return ResourceManager.GetString("ContentUpdate.AcceptPlay", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to To keep Pro, accept the new price from the App Store..
+        /// </summary>
+        internal static string ContentUpdate_AcceptApple {
+            get {
+                return ResourceManager.GetString("ContentUpdate.AcceptApple", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to A pop-up will open here in Infinite Flight..
+        /// </summary>
+        internal static string ContentUpdate_ApplePopup {
+            get {
+                return ResourceManager.GetString("ContentUpdate.ApplePopup", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Open the Play Store and go to Subscriptions..
+        /// </summary>
+        internal static string ContentUpdate_OpenSubscriptions {
+            get {
+                return ResourceManager.GetString("ContentUpdate.OpenSubscriptions", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to The Play Store app will open..
+        /// </summary>
+        internal static string ContentUpdate_OpenPlay {
+            get {
+                return ResourceManager.GetString("ContentUpdate.OpenPlay", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to You’ll see a pop-up here or the Play Store will open..
+        /// </summary>
+        internal static string ContentUpdate_PlayPopup {
+            get {
+                return ResourceManager.GetString("ContentUpdate.PlayPopup", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} / week.
+        /// </summary>
+        internal static string ContentUpdate_Week {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Week", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} / 4 weeks.
+        /// </summary>
+        internal static string ContentUpdate_FourWeeks {
+            get {
+                return ResourceManager.GetString("ContentUpdate.FourWeeks", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} / month.
+        /// </summary>
+        internal static string ContentUpdate_Month {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Month", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} / 3 months.
+        /// </summary>
+        internal static string ContentUpdate_Quarter {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Quarter", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} / 6 months.
+        /// </summary>
+        internal static string ContentUpdate_HalfYear {
+            get {
+                return ResourceManager.GetString("ContentUpdate.HalfYear", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to {0} / year.
+        /// </summary>
+        internal static string ContentUpdate_Year {
+            get {
+                return ResourceManager.GetString("ContentUpdate.Year", resourceCulture);
+            }
+        }
     }
 }
