@@ -3530,4 +3530,106 @@ Please ask to be assigned via the Scenery Editing forum first</comment>
   <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
     <value>לְהַמשִׁיך</value>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>כיסוי Ultra HD</value>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>כיסוי UHD</value>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>ראה היכן תמונות Ultra HD זמינות.</value>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>מפת UHD</value>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>אזורים מסוימים</value>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>לא ניתן היה לטעון את הכיסוי.</value>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>מכוסה</value>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>מחוץ לכיסוי</value>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>תמונות Ultra HD</value>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>אין תדריך עדיין</value>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>תכנן את הטיסה כדי לתדרך מסלולים, מהירויות V, דלק וגישה.</value>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>תדריך טיסה</value>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>תכנן את הטיסה ותדרך מסלולים, נהלים, מהירויות V ודלק עם Infinite Flight Pro.</value>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>שדרג ל-PRO</value>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>תכנן טיסה</value>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>תדריך מלא</value>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>מה חדש</value>
+  </data>
+  <data name="ProPlans.HeadlineWorld" xml:space="preserve">
+    <value>העולם כולו מחכה</value>
+  </data>
+  <data name="ProPlans.SlideLivePilotsCount" xml:space="preserve">
+    <value>{0} טייסים בו זמנית</value>
+  </data>
+  <data name="ProPlans.SlideDetailLiveCount" xml:space="preserve">
+    <value>טוסו יחד בשרתי Casual, Training ו-Expert.</value>
+  </data>
+  <data name="ProPlans.DeltaLift" xml:space="preserve">
+    <value>{0} Lift בכל חודש</value>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>נרכש דרך {0}</value>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>האתר</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>שמור על החשבון שלך</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>קשר את חשבון Infinite Flight Community שלך כדי שתוכל להתחבר שוב בטלפון חדש.</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>קשר Community</value>
+  </data>
+  <data name="RentSubControl.Help" xml:space="preserve">
+    <value>עזרה</value>
+  </data>
+  <data name="NavigationControl.AchievementsUpper" xml:space="preserve">
+    <value>הישגים</value>
+  </data>
+  <data name="SocialNetworkSettingsMiscControl.MiscUpper" xml:space="preserve">
+    <value>שונות</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccount" xml:space="preserve">
+    <value>מחק חשבון</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountDescription" xml:space="preserve">
+    <value>מסיר את המידע האישי, הסטטיסטיקות והחשבונות המקושרים שלך. המנוי שלך יישאר זמין דרך חשבון אנונימי חדש.</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountMessage" xml:space="preserve">
+    <value>פעולה זו תמחק את חשבון Infinite Flight הנוכחי שלך, כולל סטטיסטיקות וחשבונות מקושרים. פעולה זו אינה הפיכה. המנוי שלך יישאר זמין דרך חשבון אנונימי חדש.&#10;&#10;האם אתה בטוח שברצונך למחוק את החשבון?</value>
+  </data>
 </root>

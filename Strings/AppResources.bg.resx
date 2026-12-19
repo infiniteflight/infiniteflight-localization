@@ -5243,4 +5243,91 @@ Would you like to delete it?</comment>
   <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
     <value>Продължи</value>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>Покритие на Ultra HD</value>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>UHD покритие</value>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>Вижте къде са налични Ultra HD изображения.</value>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>UHD карта</value>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>Някои райони</value>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>Покритието не можа да се зареди.</value>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>В покритието</value>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>Извън покритието</value>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>Ultra HD изображения</value>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>Още няма брифинг</value>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>Планирайте полета си за брифинг на писти, V-скорости, гориво и подход.</value>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>Полетен брифинг</value>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>Планирайте полета си и преглеждайте писти, процедури, V-скорости и гориво с Infinite Flight Pro.</value>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>НАДГРАДЕТЕ ДО PRO</value>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>ПЛАНИРАЙ ПОЛЕТ</value>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>ПЪЛЕН БРИФИНГ</value>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>КАКВО НОВО</value>
+  </data>
+  <data name="ProPlans.HeadlineWorld" xml:space="preserve">
+    <value>Целият свят ви очаква</value>
+  </data>
+  <data name="ProPlans.SlideLivePilotsCount" xml:space="preserve">
+    <value>{0} пилоти наведнъж</value>
+  </data>
+  <data name="ProPlans.SlideDetailLiveCount" xml:space="preserve">
+    <value>Летете заедно в сървърите Casual, Training и Expert.</value>
+  </data>
+  <data name="ProPlans.DeltaLift" xml:space="preserve">
+    <value>{0} Lift всеки месец</value>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>Купен чрез {0}</value>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>уебсайта</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>Защитете профила си</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>Свържете профила си в Infinite Flight Community, за да можете да влезете отново на нов телефон.</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>Свържи Community</value>
+  </data>
+  <data name="RentSubControl.Help" xml:space="preserve">
+    <value>Помощ</value>
+  </data>
 </root>

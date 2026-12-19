@@ -3912,4 +3912,106 @@ Bármikor lemondhatja a Google Play előfizetési központjában.</value>
   <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
     <value>Tovább</value>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>Ultra HD lefedettség</value>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>UHD lefedettség</value>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>Nézd meg, hol érhetők el Ultra HD képek.</value>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>UHD térkép</value>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>Egyes területek</value>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>Nem sikerült betölteni a lefedettséget.</value>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>Lefedett</value>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>Lefedettségen kívül</value>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>Ultra HD képek</value>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>Még nincs eligazítás</value>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>Tervezd meg a repülést a futópályák, V-sebességek, üzemanyag és megközelítés áttekintéséhez.</value>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>Repülési eligazítás</value>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>Tervezd meg a repülést, és tekintsd át a futópályákat, eljárásokat, V-sebességeket és az üzemanyagot az Infinite Flight Pro segítségével.</value>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>VÁLTÁS PRO-RA</value>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>REPÜLÉS TERVEZÉSE</value>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>TELJES ELIGAZÍTÁS</value>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>ÚJDONSÁGOK</value>
+  </data>
+  <data name="ProPlans.HeadlineWorld" xml:space="preserve">
+    <value>Az egész világ vár rád</value>
+  </data>
+  <data name="ProPlans.SlideLivePilotsCount" xml:space="preserve">
+    <value>{0} pilóta egyszerre</value>
+  </data>
+  <data name="ProPlans.SlideDetailLiveCount" xml:space="preserve">
+    <value>Repülj együtt a Casual, Training és Expert szervereken.</value>
+  </data>
+  <data name="ProPlans.DeltaLift" xml:space="preserve">
+    <value>Havonta {0} Lift</value>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>Vásárolva: {0}</value>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>a weboldal</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>Tartsd biztonságban a fiókod</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>Kapcsold össze az Infinite Flight Community fiókodat, hogy új telefonon is be tudj jelentkezni.</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>Community összekapcsolása</value>
+  </data>
+  <data name="RentSubControl.Help" xml:space="preserve">
+    <value>Súgó</value>
+  </data>
+  <data name="NavigationControl.AchievementsUpper" xml:space="preserve">
+    <value>EREDMÉNYEK</value>
+  </data>
+  <data name="SocialNetworkSettingsMiscControl.MiscUpper" xml:space="preserve">
+    <value>EGYÉB</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccount" xml:space="preserve">
+    <value>Fiók törlése</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountDescription" xml:space="preserve">
+    <value>Törli a személyes adataidat, statisztikáidat és összekapcsolt fiókjaidat. Az előfizetésed egy új, névtelen fiókon keresztül továbbra is elérhető marad.</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountMessage" xml:space="preserve">
+    <value>Ez törli a jelenlegi Infinite Flight fiókodat, a statisztikáiddal és az összekapcsolt fiókokkal együtt. EZ NEM VONHATÓ VISSZA. Az előfizetésed egy új névtelen fiókon keresztül továbbra is elérhető marad.&#10;&#10;Biztosan törölni szeretnéd a fiókot?</value>
+  </data>
 </root>

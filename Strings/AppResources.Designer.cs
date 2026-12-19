@@ -12839,5 +12839,158 @@ namespace Fds.Framework.EmbeddedResources {
                 return ResourceManager.GetString("ContentUpdate.Year", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ultra HD coverage.
+        /// </summary>
+        internal static string UltraHd_CoverageTitle {
+            get {
+                return ResourceManager.GetString("UltraHd.CoverageTitle", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to UHD coverage.
+        /// </summary>
+        internal static string UltraHd_CoverageShortTitle {
+            get {
+                return ResourceManager.GetString("UltraHd.CoverageShortTitle", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to See where Ultra HD imagery is available..
+        /// </summary>
+        internal static string UltraHd_CoverageSubtitle {
+            get {
+                return ResourceManager.GetString("UltraHd.CoverageSubtitle", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to UHD Map.
+        /// </summary>
+        internal static string UltraHd_CoverageMapButton {
+            get {
+                return ResourceManager.GetString("UltraHd.CoverageMapButton", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Some areas.
+        /// </summary>
+        internal static string UltraHd_CoverageSome {
+            get {
+                return ResourceManager.GetString("UltraHd.CoverageSome", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Couldn’t load coverage..
+        /// </summary>
+        internal static string UltraHd_CoverageError {
+            get {
+                return ResourceManager.GetString("UltraHd.CoverageError", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Covered.
+        /// </summary>
+        internal static string UltraHd_CoverageInside {
+            get {
+                return ResourceManager.GetString("UltraHd.CoverageInside", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Outside coverage.
+        /// </summary>
+        internal static string UltraHd_CoverageOutside {
+            get {
+                return ResourceManager.GetString("UltraHd.CoverageOutside", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Ultra HD imagery.
+        /// </summary>
+        internal static string UltraHd_ImageryLabel {
+            get {
+                return ResourceManager.GetString("UltraHd.ImageryLabel", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to No briefing yet.
+        /// </summary>
+        internal static string FlightBrief_EmptyTitle {
+            get {
+                return ResourceManager.GetString("FlightBrief.EmptyTitle", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Plan your flight to brief the runways, V-speeds, fuel and approach..
+        /// </summary>
+        internal static string FlightBrief_EmptyBody {
+            get {
+                return ResourceManager.GetString("FlightBrief.EmptyBody", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Flight Briefing.
+        /// </summary>
+        internal static string FlightBrief_LockedTitle {
+            get {
+                return ResourceManager.GetString("FlightBrief.LockedTitle", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Plan your flight and brief runways, procedures, V-speeds, and fuel with Infinite Flight Pro..
+        /// </summary>
+        internal static string FlightBrief_LockedBody {
+            get {
+                return ResourceManager.GetString("FlightBrief.LockedBody", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to UPGRADE TO PRO.
+        /// </summary>
+        internal static string FlightBrief_UpgradeButton {
+            get {
+                return ResourceManager.GetString("FlightBrief.UpgradeButton", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to PLAN FLIGHT.
+        /// </summary>
+        internal static string FlightBrief_PlanFlight {
+            get {
+                return ResourceManager.GetString("FlightBrief.PlanFlight", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to FULL BRIEF.
+        /// </summary>
+        internal static string FlightBrief_FullBrief {
+            get {
+                return ResourceManager.GetString("FlightBrief.FullBrief", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to WHAT'S NEW.
+        /// </summary>
+        internal static string NavigationControl_WhatsNewUpper {
+            get {
+                return ResourceManager.GetString("NavigationControl.WhatsNewUpper", resourceCulture);
+            }
+        }
     }
 }
