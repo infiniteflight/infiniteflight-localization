@@ -3838,4 +3838,106 @@ Batalkan pada bila-bila masa di Pusat Langganan Google Play.</value>
   <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
     <value>Teruskan</value>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>Liputan Ultra HD</value>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>Liputan UHD</value>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>Lihat tempat imej Ultra HD tersedia.</value>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>Peta UHD</value>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>Beberapa kawasan</value>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>Tidak dapat memuatkan liputan.</value>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>Diliputi</value>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>Di luar liputan</value>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>Imej Ultra HD</value>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>Tiada taklimat lagi</value>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>Rancang penerbangan anda untuk menyemak landasan, kelajuan V, bahan api dan pendekatan.</value>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>Taklimat Penerbangan</value>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>Rancang penerbangan anda dan semak landasan, prosedur, kelajuan V dan bahan api dengan Infinite Flight Pro.</value>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>NAIK TARAF KE PRO</value>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>RANCANG PENERBANGAN</value>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>TAKLIMAT PENUH</value>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>PERKARA BAHARU</value>
+  </data>
+  <data name="ProPlans.HeadlineWorld" xml:space="preserve">
+    <value>Seluruh dunia menanti</value>
+  </data>
+  <data name="ProPlans.SlideLivePilotsCount" xml:space="preserve">
+    <value>{0} juruterbang serentak</value>
+  </data>
+  <data name="ProPlans.SlideDetailLiveCount" xml:space="preserve">
+    <value>Terbang bersama di pelayan Casual, Training dan Expert.</value>
+  </data>
+  <data name="ProPlans.DeltaLift" xml:space="preserve">
+    <value>{0} Lift setiap bulan</value>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>Dibeli melalui {0}</value>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>laman web</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>Pastikan akaun anda selamat</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>Pautkan akaun Infinite Flight Community anda supaya anda boleh log masuk semula pada telefon baharu.</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>Pautkan Community</value>
+  </data>
+  <data name="RentSubControl.Help" xml:space="preserve">
+    <value>Bantuan</value>
+  </data>
+  <data name="NavigationControl.AchievementsUpper" xml:space="preserve">
+    <value>PENCAPAIAN</value>
+  </data>
+  <data name="SocialNetworkSettingsMiscControl.MiscUpper" xml:space="preserve">
+    <value>PELBAGAI</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccount" xml:space="preserve">
+    <value>Padam Akaun</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountDescription" xml:space="preserve">
+    <value>Memadamkan maklumat peribadi, statistik dan akaun terpaut anda. Langganan anda masih tersedia melalui akaun tanpa nama baharu.</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountMessage" xml:space="preserve">
+    <value>Ini akan memadamkan akaun Infinite Flight semasa anda, termasuk statistik dan akaun terpaut. TINDAKAN INI TIDAK BOLEH DIBATALKAN. Langganan anda masih tersedia melalui akaun tanpa nama baharu.&#10;&#10;Adakah anda pasti mahu memadamkan akaun ini?</value>
+  </data>
 </root>

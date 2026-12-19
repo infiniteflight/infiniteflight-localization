@@ -5256,4 +5256,91 @@ Would you like to delete it?</comment>
   <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
     <value>继续</value>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>超高清覆盖范围</value>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>UHD 覆盖范围</value>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>查看超高清影像的覆盖区域。</value>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>UHD 地图</value>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>部分区域</value>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>无法加载覆盖范围。</value>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>已覆盖</value>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>未覆盖</value>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>超高清影像</value>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>暂无简报</value>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>规划航班以查看跑道、V 速度、燃油和进近简报。</value>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>航班简报</value>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>使用 Infinite Flight Pro 规划航班，并查看跑道、程序、V 速度和燃油简报。</value>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>升级到 PRO</value>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>规划航班</value>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>完整简报</value>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>最新动态</value>
+  </data>
+  <data name="ProPlans.HeadlineWorld" xml:space="preserve">
+    <value>整个世界等你探索</value>
+  </data>
+  <data name="ProPlans.SlideLivePilotsCount" xml:space="preserve">
+    <value>同时在线 {0} 名飞行员</value>
+  </data>
+  <data name="ProPlans.SlideDetailLiveCount" xml:space="preserve">
+    <value>在 Casual、Training 和 Expert 服务器上共同飞行。</value>
+  </data>
+  <data name="ProPlans.DeltaLift" xml:space="preserve">
+    <value>每月 {0} 个 Lift</value>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>通过 {0} 购买</value>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>网站</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>保护你的账号安全</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>绑定你的 Infinite Flight Community 账号，以便在新手机上重新登录。</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>绑定 Community</value>
+  </data>
+  <data name="RentSubControl.Help" xml:space="preserve">
+    <value>帮助</value>
+  </data>
 </root>

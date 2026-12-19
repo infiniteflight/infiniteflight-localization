@@ -4126,4 +4126,91 @@ Saia do voo atual e tente novamente.</value>
   <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
     <value>Continuar</value>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>Cobertura Ultra HD</value>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>Cobertura UHD</value>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>Veja onde as imagens Ultra HD estão disponíveis.</value>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>Mapa UHD</value>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>Algumas áreas</value>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>Não foi possível carregar a cobertura.</value>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>Com cobertura</value>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>Fora da cobertura</value>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>Imagens Ultra HD</value>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>Ainda sem briefing</value>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>Planeje seu voo para revisar pistas, velocidades V, combustível e aproximação.</value>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>Briefing de Voo</value>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>Planeje seu voo e revise pistas, procedimentos, velocidades V e combustível com o Infinite Flight Pro.</value>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>ATUALIZAR PARA O PRO</value>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>PLANEJAR VOO</value>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>BRIEFING COMPLETO</value>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>NOVIDADES</value>
+  </data>
+  <data name="ProPlans.HeadlineWorld" xml:space="preserve">
+    <value>O mundo inteiro espera</value>
+  </data>
+  <data name="ProPlans.SlideLivePilotsCount" xml:space="preserve">
+    <value>{0} pilotos ao mesmo tempo</value>
+  </data>
+  <data name="ProPlans.SlideDetailLiveCount" xml:space="preserve">
+    <value>Voe junto nos servidores Casual, Training e Expert.</value>
+  </data>
+  <data name="ProPlans.DeltaLift" xml:space="preserve">
+    <value>{0} Lift todo mês</value>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>Comprado via {0}</value>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>o site</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>Mantenha sua conta segura</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>Vincule sua conta Infinite Flight Community para poder entrar novamente em um novo aparelho.</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>Vincular Community</value>
+  </data>
+  <data name="RentSubControl.Help" xml:space="preserve">
+    <value>Ajuda</value>
+  </data>
 </root>

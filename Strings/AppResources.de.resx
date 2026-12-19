@@ -3998,4 +3998,106 @@ Kündigen Sie jederzeit im Abonnementzentrum von Google Play.</value>
   <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
     <value>Weiter</value>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>Ultra-HD-Abdeckung</value>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>UHD-Abdeckung</value>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>Sieh dir an, wo Ultra-HD-Bilder verfügbar sind.</value>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>UHD-Karte</value>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>Einige Gebiete</value>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>Abdeckung konnte nicht geladen werden.</value>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>Abgedeckt</value>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>Außerhalb der Abdeckung</value>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>Ultra-HD-Bilder</value>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>Noch kein Briefing</value>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>Plane deinen Flug für Pisten, V-Geschwindigkeiten, Treibstoff und Anflug.</value>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>Flugbriefing</value>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>Plane deinen Flug und prüfe Pisten, Verfahren, V-Geschwindigkeiten und Treibstoff mit Infinite Flight Pro.</value>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>AUF PRO UPGRADEN</value>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>FLUG PLANEN</value>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>VOLLES BRIEFING</value>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>NEUIGKEITEN</value>
+  </data>
+  <data name="ProPlans.HeadlineWorld" xml:space="preserve">
+    <value>Die ganze Welt wartet</value>
+  </data>
+  <data name="ProPlans.SlideLivePilotsCount" xml:space="preserve">
+    <value>{0} Piloten gleichzeitig</value>
+  </data>
+  <data name="ProPlans.SlideDetailLiveCount" xml:space="preserve">
+    <value>Fliege gemeinsam auf den Casual-, Training- und Expert-Servern.</value>
+  </data>
+  <data name="ProPlans.DeltaLift" xml:space="preserve">
+    <value>{0} Lift jeden Monat</value>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>Gekauft über {0}</value>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>die Website</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>Schütze dein Konto</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>Verknüpfe dein Infinite Flight Community-Konto, damit du dich auf einem neuen Gerät wieder anmelden kannst.</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>Community verknüpfen</value>
+  </data>
+  <data name="RentSubControl.Help" xml:space="preserve">
+    <value>Hilfe</value>
+  </data>
+  <data name="NavigationControl.AchievementsUpper" xml:space="preserve">
+    <value>ERFOLGE</value>
+  </data>
+  <data name="SocialNetworkSettingsMiscControl.MiscUpper" xml:space="preserve">
+    <value>SONSTIGES</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccount" xml:space="preserve">
+    <value>Konto löschen</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountDescription" xml:space="preserve">
+    <value>Entfernt persönliche Daten, Statistiken und verknüpfte Konten. Dein Abo bleibt über ein neues anonymes Konto verfügbar.</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountMessage" xml:space="preserve">
+    <value>Dadurch wird dein aktuelles Infinite-Flight-Konto einschließlich Statistiken und verknüpfter Konten gelöscht. DIES KANN NICHT RÜCKGÄNGIG GEMACHT WERDEN. Dein Abo bleibt über ein neues anonymes Konto verfügbar.&#10;&#10;Möchtest du das Konto wirklich löschen?</value>
+  </data>
 </root>

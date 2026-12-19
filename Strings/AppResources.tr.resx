@@ -3969,4 +3969,106 @@ Google Play Abonelik Merkezi'nde istediğiniz zaman iptal edebilirsiniz.</value>
   <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
     <value>Devam et</value>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>Ultra HD kapsamı</value>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>UHD kapsamı</value>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>Ultra HD görüntülerin nerede kullanılabilir olduğunu görün.</value>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>UHD Harita</value>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>Bazı bölgeler</value>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>Kapsam yüklenemedi.</value>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>Kapsam dahilinde</value>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>Kapsam dışında</value>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>Ultra HD görüntüler</value>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>Henüz brifing yok</value>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>Pistler, V-hızları, yakıt ve yaklaşma brifingi için uçuşunuzu planlayın.</value>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>Uçuş Brifingi</value>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>Infinite Flight Pro ile uçuşunuzu planlayın ve pistler, prosedürler, V-hızları ile yakıt brifingi alın.</value>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>PRO'YA YÜKSELT</value>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>UÇUŞU PLANLA</value>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>TAM BRİFİNG</value>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>YENİLİKLER</value>
+  </data>
+  <data name="ProPlans.HeadlineWorld" xml:space="preserve">
+    <value>Tüm dünya sizi bekliyor</value>
+  </data>
+  <data name="ProPlans.SlideLivePilotsCount" xml:space="preserve">
+    <value>Aynı anda {0} pilot</value>
+  </data>
+  <data name="ProPlans.SlideDetailLiveCount" xml:space="preserve">
+    <value>Casual, Training ve Expert sunucularında birlikte uçun.</value>
+  </data>
+  <data name="ProPlans.DeltaLift" xml:space="preserve">
+    <value>Her ay {0} Lift</value>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>{0} ile alındı</value>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>web sitesi</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>Hesabınızı güvende tutun</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>Yeni bir telefonda tekrar giriş yapabilmek için Infinite Flight Community hesabınızı bağlayın.</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>Community'yi Bağla</value>
+  </data>
+  <data name="RentSubControl.Help" xml:space="preserve">
+    <value>Yardım</value>
+  </data>
+  <data name="NavigationControl.AchievementsUpper" xml:space="preserve">
+    <value>BAŞARILAR</value>
+  </data>
+  <data name="SocialNetworkSettingsMiscControl.MiscUpper" xml:space="preserve">
+    <value>DİĞER</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccount" xml:space="preserve">
+    <value>Hesabı Sil</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountDescription" xml:space="preserve">
+    <value>Kişisel bilgilerinizi, istatistiklerinizi ve bağlı hesaplarınızı kaldırır. Aboneliğiniz yeni ve anonim bir hesap üzerinden kullanılabilir olmaya devam eder.</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountMessage" xml:space="preserve">
+    <value>Bu işlem mevcut Infinite Flight hesabınızı, istatistiklerinizi ve bağlı hesaplarınızı silecektir. BU İŞLEM GERİ ALINAMAZ. Aboneliğiniz yeni bir anonim hesap üzerinden kullanılabilir olmaya devam eder.&#10;&#10;Hesabı silmek istediğinizden emin misiniz?</value>
+  </data>
 </root>

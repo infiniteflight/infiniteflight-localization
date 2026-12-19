@@ -3807,4 +3807,106 @@ Check map for more information</comment>
   <data name="PurchaseAccountPrompt.StartNew" xml:space="preserve">
     <value>Продолжить</value>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>Покрытие Ultra HD</value>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>Покрытие UHD</value>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>Посмотрите, где доступны снимки Ultra HD.</value>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>Карта UHD</value>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>Некоторые области</value>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>Не удалось загрузить покрытие.</value>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>В зоне покрытия</value>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>Вне зоны покрытия</value>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>Снимки Ultra HD</value>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>Брифинга ещё нет</value>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>Спланируйте полёт для брифинга полос, V-скоростей, топлива и захода.</value>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>Предполётный брифинг</value>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>Планируйте полёт и изучайте полосы, процедуры, V-скорости и топливо с Infinite Flight Pro.</value>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>ПЕРЕЙТИ НА PRO</value>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>ПЛАНИРОВАТЬ ПОЛЁТ</value>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>ПОЛНЫЙ БРИФИНГ</value>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>ЧТО НОВОГО</value>
+  </data>
+  <data name="ProPlans.HeadlineWorld" xml:space="preserve">
+    <value>Весь мир ждёт</value>
+  </data>
+  <data name="ProPlans.SlideLivePilotsCount" xml:space="preserve">
+    <value>{0} пилотов одновременно</value>
+  </data>
+  <data name="ProPlans.SlideDetailLiveCount" xml:space="preserve">
+    <value>Летайте вместе на серверах Casual, Training и Expert.</value>
+  </data>
+  <data name="ProPlans.DeltaLift" xml:space="preserve">
+    <value>{0} Lift каждый месяц</value>
+  </data>
+  <data name="Settings.Account.Subscription.BoughtWith" xml:space="preserve">
+    <value>Куплено через {0}</value>
+  </data>
+  <data name="Settings.Account.Store.AppStore" xml:space="preserve">
+    <value>App Store</value>
+  </data>
+  <data name="Settings.Account.Store.GooglePlay" xml:space="preserve">
+    <value>Google Play</value>
+  </data>
+  <data name="Settings.Account.Store.Website" xml:space="preserve">
+    <value>веб-сайт</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Title" xml:space="preserve">
+    <value>Защитите свой аккаунт</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Message" xml:space="preserve">
+    <value>Привяжите аккаунт Infinite Flight Community, чтобы снова войти на новом телефоне.</value>
+  </data>
+  <data name="PurchaseLinkPrompt.Link" xml:space="preserve">
+    <value>Привязать Community</value>
+  </data>
+  <data name="RentSubControl.Help" xml:space="preserve">
+    <value>Помощь</value>
+  </data>
+  <data name="NavigationControl.AchievementsUpper" xml:space="preserve">
+    <value>ДОСТИЖЕНИЯ</value>
+  </data>
+  <data name="SocialNetworkSettingsMiscControl.MiscUpper" xml:space="preserve">
+    <value>РАЗНОЕ</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccount" xml:space="preserve">
+    <value>Удалить аккаунт</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountDescription" xml:space="preserve">
+    <value>Удаляет ваши личные данные, статистику и привязанные аккаунты. Подписка останется доступной через новый анонимный аккаунт.</value>
+  </data>
+  <data name="UserAccountControl.DeleteAccountMessage" xml:space="preserve">
+    <value>Это удалит ваш текущий аккаунт Infinite Flight, включая статистику и привязанные аккаунты. ЭТО ДЕЙСТВИЕ НЕОБРАТИМО. Подписка останется доступной через новый анонимный аккаунт.&#10;&#10;Вы уверены, что хотите удалить аккаунт?</value>
+  </data>
 </root>

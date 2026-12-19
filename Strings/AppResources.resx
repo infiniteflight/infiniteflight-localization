@@ -5802,4 +5802,72 @@ Press Cancel to turn it off.</value>
     <value>{0} / year</value>
     <comment>{0} is the formatted price and currency.</comment>
   </data>
+  <data name="UltraHd.CoverageTitle" xml:space="preserve">
+    <value>Ultra HD coverage</value>
+    <comment>Title for the Ultra HD imagery coverage map.</comment>
+  </data>
+  <data name="UltraHd.CoverageShortTitle" xml:space="preserve">
+    <value>UHD coverage</value>
+    <comment>Short header title for the Ultra HD coverage modal.</comment>
+  </data>
+  <data name="UltraHd.CoverageSubtitle" xml:space="preserve">
+    <value>See where Ultra HD imagery is available.</value>
+    <comment>Subtitle for opening the Ultra HD coverage map.</comment>
+  </data>
+  <data name="UltraHd.CoverageMapButton" xml:space="preserve">
+    <value>UHD Map</value>
+    <comment>Short toolbar button label on the Free Flight map to open Ultra HD coverage.</comment>
+  </data>
+  <data name="UltraHd.CoverageSome" xml:space="preserve">
+    <value>Some areas</value>
+    <comment>Detail label for countries with partial Ultra HD coverage.</comment>
+  </data>
+  <data name="UltraHd.CoverageError" xml:space="preserve">
+    <value>Couldn’t load coverage.</value>
+    <comment>Error message when the Ultra HD coverage map fails to load.</comment>
+  </data>
+  <data name="UltraHd.CoverageInside" xml:space="preserve">
+    <value>Covered</value>
+    <comment>Status label when a tapped location is inside Ultra HD coverage.</comment>
+  </data>
+  <data name="UltraHd.CoverageOutside" xml:space="preserve">
+    <value>Outside coverage</value>
+    <comment>Status label when a tapped location is outside Ultra HD coverage.</comment>
+  </data>
+  <data name="UltraHd.ImageryLabel" xml:space="preserve">
+    <value>Ultra HD imagery</value>
+    <comment>Legend label on the Ultra HD coverage map.</comment>
+  </data>
+  <data name="FlightBrief.EmptyTitle" xml:space="preserve">
+    <value>No briefing yet</value>
+    <comment>Title on the flight briefing tab before a flight plan is created.</comment>
+  </data>
+  <data name="FlightBrief.EmptyBody" xml:space="preserve">
+    <value>Plan your flight to brief the runways, V-speeds, fuel and approach.</value>
+    <comment>Body text on the flight briefing tab before a flight plan is created.</comment>
+  </data>
+  <data name="FlightBrief.LockedTitle" xml:space="preserve">
+    <value>Flight Briefing</value>
+    <comment>Title on the locked flight briefing tab for non-Pro users.</comment>
+  </data>
+  <data name="FlightBrief.LockedBody" xml:space="preserve">
+    <value>Plan your flight and brief runways, procedures, V-speeds, and fuel with Infinite Flight Pro.</value>
+    <comment>Body text on the locked flight briefing tab for non-Pro users.</comment>
+  </data>
+  <data name="FlightBrief.UpgradeButton" xml:space="preserve">
+    <value>UPGRADE TO PRO</value>
+    <comment>Button label on the locked flight briefing tab.</comment>
+  </data>
+  <data name="FlightBrief.PlanFlight" xml:space="preserve">
+    <value>PLAN FLIGHT</value>
+    <comment>Button label on the flight briefing tab to open the planner.</comment>
+  </data>
+  <data name="FlightBrief.FullBrief" xml:space="preserve">
+    <value>FULL BRIEF</value>
+    <comment>Button label on the flight briefing tab to open the full briefing.</comment>
+  </data>
+  <data name="NavigationControl.WhatsNewUpper" xml:space="preserve">
+    <value>WHAT'S NEW</value>
+    <comment>Main menu navigation button label for What's New.</comment>
+  </data>
 </root>
